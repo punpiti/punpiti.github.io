@@ -24,9 +24,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/site.css?v=12">
+  <link rel="stylesheet" href="assets/site.css?v=13">
   <script src="assets/articles-data.js?v=55" defer></script>
-  <script src="assets/me-articles.js?v=7" defer></script>
+  <script src="assets/me-articles.js?v=8" defer></script>
   <script src="assets/site-shell.js?v=2" defer></script>
   <script src="assets/site-analytics.js?v=2" defer></script>
 </head>
@@ -45,30 +45,32 @@
     </div>
   </header>
 
-  <main class="page prose">
-    <div class="kicker">Articles</div>
-    <h1>บทความและข้อเขียน</h1>
-    <p>ข้อเขียนของผมเรื่อง AI การศึกษา มหาวิทยาลัย การวิจัย และการพัฒนาคน รวมทั้งบทความจาก Facebook ที่เก็บไว้อ่านย้อนหลัง เลือกอ่านตามความสนใจ หรือค้นจากชื่อเรื่องและคำสำคัญได้ครับ</p>
+  <main class="page prose article-archive">
+    <div class="article-archive-intro">
+      <div class="kicker">Articles</div>
+      <h1>บทความและข้อเขียน</h1>
+      <p>ข้อเขียนของผมเรื่อง AI การศึกษา มหาวิทยาลัย การวิจัย และการพัฒนาคน รวมทั้งบทความจาก Facebook ที่เก็บไว้อ่านย้อนหลัง เลือกอ่านตามความสนใจ หรือค้นจากชื่อเรื่องและคำสำคัญได้ครับ</p>
 
-    <section class="article-tools" aria-label="ค้นหาบทความ">
-      <label for="article-search">ค้นหาบทความ</label>
-      <input id="article-search" type="search" placeholder="ค้นจากชื่อเรื่อง หมวด หรือ tag">
-      <div id="article-filter-status" class="filter-status" hidden></div>
-      <div class="filter-chips" aria-label="ตัวกรองบทความ">
-        <a href="articles.html">ทั้งหมด</a>
-        <a href="articles.html?topic=education">การศึกษา</a>
-        <a href="articles.html?topic=university">มหาวิทยาลัย</a>
-        <a href="articles.html?topic=talent-development">การพัฒนาคน</a>
-        <a href="articles.html?topic=computer-olympiad">คอมพิวเตอร์โอลิมปิก</a>
-        <a href="articles.html?topic=university-council">สภามหาวิทยาลัย</a>
-        <a href="articles.html?topic=tcas">TCAS</a>
-        <a href="articles.html?tag=ai">AI</a>
+      <section class="article-tools" aria-label="ค้นหาบทความ">
+        <label for="article-search">ค้นหาบทความ</label>
+        <input id="article-search" type="search" placeholder="ค้นจากชื่อเรื่อง หมวด หรือ tag">
+        <div id="article-filter-status" class="filter-status" hidden></div>
+        <div class="filter-chips" aria-label="ตัวกรองบทความ">
+          <a href="articles.html">ทั้งหมด</a>
+          <a href="articles.html?topic=education">การศึกษา</a>
+          <a href="articles.html?topic=university">มหาวิทยาลัย</a>
+          <a href="articles.html?topic=talent-development">การพัฒนาคน</a>
+          <a href="articles.html?topic=computer-olympiad">คอมพิวเตอร์โอลิมปิก</a>
+          <a href="articles.html?topic=university-council">สภามหาวิทยาลัย</a>
+          <a href="articles.html?topic=tcas">TCAS</a>
+          <a href="articles.html?tag=ai">AI</a>
+        </div>
+      </section>
+
+      <div id="article-view-controls" class="article-view-controls" role="group" aria-label="รูปแบบการแสดงบทความ" hidden>
+        <button type="button" data-article-view="list" aria-pressed="true" aria-controls="article-list">List</button>
+        <button type="button" data-article-view="browse" aria-pressed="false" aria-controls="article-list">Browsing</button>
       </div>
-    </section>
-
-    <div id="article-view-controls" class="article-view-controls" role="group" aria-label="รูปแบบการแสดงบทความ" hidden>
-      <button type="button" data-article-view="list" aria-pressed="true" aria-controls="article-list">List</button>
-      <button type="button" data-article-view="browse" aria-pressed="false" aria-controls="article-list">Browsing</button>
     </div>
 
     <!-- BEGIN GENERATED ARTICLE LIST -->
@@ -1842,6 +1844,13 @@
       </a>
     </section>
     <!-- END GENERATED ARTICLE LIST -->
+    <div id="article-preview" class="article-preview" aria-hidden="true" hidden>
+      <img alt="">
+      <div class="article-preview__body">
+        <div class="meta"></div>
+        <div class="article-preview__title"></div>
+      </div>
+    </div>
   </main>
 
   <footer class="site-footer">

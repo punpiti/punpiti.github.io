@@ -8,10 +8,72 @@
   const params = new URLSearchParams(window.location.search);
   const viewControls = document.querySelector("#article-view-controls");
   const chips = document.querySelectorAll(".filter-chips a");
+  const preview = document.querySelector("#article-preview");
+  let previewTile = null;
+
+  function hidePreview() {
+    if (!preview) return;
+    preview.hidden = true;
+    previewTile = null;
+  }
+
+  function showPreview(tile) {
+    if (!preview || !tile || !list.classList.contains("article-list--browse")) return;
+    const image = tile.querySelector("img");
+    if (!image) return;
+    previewTile = tile;
+    preview.querySelector("img").src = image.currentSrc || image.src;
+    preview.querySelector(".meta").textContent = tile.querySelector(".meta").textContent;
+    preview.querySelector(".article-preview__title").textContent = tile.querySelector("h3").textContent;
+    preview.hidden = false;
+
+    positionPreview();
+  }
+
+  function positionPreview() {
+    const tileRect = previewTile.getBoundingClientRect();
+    const previewRect = preview.getBoundingClientRect();
+    const viewportWidth = document.documentElement.clientWidth;
+    const viewportHeight = document.documentElement.clientHeight;
+    if (tileRect.bottom <= 0 || tileRect.top >= viewportHeight) {
+      hidePreview();
+      return;
+    }
+    const left = Math.max(8, Math.min(tileRect.left + (tileRect.width - previewRect.width) / 2, viewportWidth - previewRect.width - 8));
+    const top = Math.max(8, Math.min(tileRect.top + (tileRect.height - previewRect.height) / 2, viewportHeight - previewRect.height - 8));
+    preview.style.left = `${left}px`;
+    preview.style.top = `${top}px`;
+  }
+
+  if (list && preview) {
+    list.addEventListener("pointerover", (event) => {
+      const tile = event.target.closest(".article-row");
+      if (event.pointerType === "mouse" && tile !== previewTile) showPreview(tile);
+    });
+    list.addEventListener("pointerout", (event) => {
+      if (previewTile && !previewTile.contains(event.relatedTarget)) hidePreview();
+    });
+    list.addEventListener("focusin", (event) => {
+      if (event.target.matches(":focus-visible")) showPreview(event.target.closest(".article-row"));
+    });
+    list.addEventListener("focusout", hidePreview);
+    window.addEventListener("scroll", () => {
+      if (previewTile && previewTile.matches(":focus-visible")) positionPreview();
+      else hidePreview();
+    }, { passive: true });
+    window.addEventListener("resize", () => {
+      if (previewTile) positionPreview();
+    });
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") hidePreview();
+    });
+  }
 
   function setView(view) {
     const browse = view === "browse";
+    hidePreview();
     list.classList.toggle("article-list--browse", browse);
+    list.closest(".article-archive").classList.toggle("article-archive--browse", browse);
     if (browse) params.set("view", "browse");
     else params.delete("view");
     const query = params.toString();
@@ -79,6 +141,7 @@
 
   function render(items) {
     if (!list) return;
+    hidePreview();
     list.innerHTML = "";
 
     if (!items.length) {
