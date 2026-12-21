@@ -6,6 +6,28 @@
   if (!Array.isArray(window.ARTICLES_DATA)) return;
   const articles = window.ARTICLES_DATA;
   const params = new URLSearchParams(window.location.search);
+  const viewControls = document.querySelector("#article-view-controls");
+  const chips = document.querySelectorAll(".filter-chips a");
+
+  function setView(view) {
+    const browse = view === "browse";
+    list.classList.toggle("article-list--browse", browse);
+    if (browse) params.set("view", "browse");
+    else params.delete("view");
+    const query = params.toString();
+    history.replaceState(history.state, "", window.location.pathname + (query ? `?${query}` : "") + window.location.hash);
+    viewControls.querySelectorAll("button").forEach((button) => {
+      button.setAttribute("aria-pressed", String(button.dataset.articleView === view));
+    });
+    chips.forEach((chip) => {
+      const url = new URL(chip.href);
+      if (browse) url.searchParams.set("view", "browse");
+      else url.searchParams.delete("view");
+      chip.href = url.href;
+    });
+    const clear = status && status.querySelector("a");
+    if (clear) clear.href = browse ? "articles.html?view=browse" : "articles.html";
+  }
   const initialTag = (params.get("tag") || "").trim().toLowerCase();
   const initialTopic = (params.get("topic") || "").trim().toLowerCase();
   const labelByTag = {
@@ -114,7 +136,13 @@
 
     if ((initialTag || activeTopic) && status) {
       status.hidden = false;
-      status.innerHTML = `กำลังกรอง: <strong>${activeLabel}</strong> (${items.length} บทความ) <a href="articles.html">ล้างตัวกรอง</a>`;
+      status.replaceChildren(document.createTextNode("กำลังกรอง: "));
+      const label = document.createElement("strong");
+      label.textContent = activeLabel;
+      const clear = document.createElement("a");
+      clear.href = list.classList.contains("article-list--browse") ? "articles.html?view=browse" : "articles.html";
+      clear.textContent = "ล้างตัวกรอง";
+      status.append(label, ` (${items.length} บทความ) `, clear);
     }
   }
 
@@ -126,7 +154,9 @@
   function markActiveChip() {
     const current = initialTopic ? `topic=${initialTopic}` : initialTag ? `tag=${initialTag}` : "";
     document.querySelectorAll(".filter-chips a").forEach((chip) => {
-      const query = (chip.getAttribute("href") || "").split("?")[1] || "";
+      const filter = new URL(chip.href);
+      filter.searchParams.delete("view");
+      const query = filter.searchParams.toString();
       const isActive = current ? query === current : !query;
       chip.classList.toggle("is-active", isActive);
       if (isActive) chip.setAttribute("aria-current", "true");
@@ -134,6 +164,14 @@
   }
 
   markActiveChip();
+
+  if (viewControls && list) {
+    setView(params.get("view") === "browse" ? "browse" : "list");
+    viewControls.hidden = false;
+    viewControls.querySelectorAll("button").forEach((button) => {
+      button.addEventListener("click", () => setView(button.dataset.articleView));
+    });
+  }
 
   if (search) search.addEventListener("input", update);
   if (initialTag || activeTopic || !list || !list.children.length) update();

@@ -24,9 +24,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/site.css?v=11">
+  <link rel="stylesheet" href="assets/site.css?v=12">
   <script src="assets/articles-data.js?v=55" defer></script>
-  <script src="assets/me-articles.js?v=6" defer></script>
+  <script src="assets/me-articles.js?v=7" defer></script>
   <script src="assets/site-shell.js?v=2" defer></script>
   <script src="assets/site-analytics.js?v=2" defer></script>
 </head>
@@ -65,6 +65,11 @@
         <a href="articles.html?tag=ai">AI</a>
       </div>
     </section>
+
+    <div id="article-view-controls" class="article-view-controls" role="group" aria-label="รูปแบบการแสดงบทความ" hidden>
+      <button type="button" data-article-view="list" aria-pressed="true" aria-controls="article-list">List</button>
+      <button type="button" data-article-view="browse" aria-pressed="false" aria-controls="article-list">Browsing</button>
+    </div>
 
     <!-- BEGIN GENERATED ARTICLE LIST -->
     <section id="article-list" class="article-list" aria-live="polite">

@@ -1308,3 +1308,143 @@ h1 {
   margin-top: 12px;
   font-size: 0.86rem;
 }
+
+/* Article browsing uses the same archive cards and filters as the list view. */
+.article-view-controls:not([hidden]) {
+  display: flex;
+  justify-content: flex-end;
+  gap: 6px;
+}
+
+.article-view-controls button {
+  padding: 8px 16px;
+  border: 1px solid var(--accent-line);
+  border-radius: 8px;
+  background: var(--white);
+  color: var(--accent-deep);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.article-view-controls button[aria-pressed="true"] {
+  background: var(--accent-deep);
+  color: var(--white);
+}
+
+.article-list--browse {
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(calc(100vw - 24px), 1800px);
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 3px;
+}
+
+.article-list--browse .article-row {
+  position: relative;
+  display: block;
+  aspect-ratio: 1;
+  overflow: hidden;
+  padding: 0;
+  border: 0;
+  border-radius: 3px;
+  background: #172b38;
+  color: #fff;
+}
+
+.article-list--browse .article-row img {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 1;
+  border-radius: 0;
+  background: #172b38;
+  object-fit: cover;
+}
+
+.article-list--browse .article-row__body {
+  position: absolute;
+  inset: auto 0 0;
+  padding: 36px 12px 12px;
+  background: linear-gradient(transparent, rgba(8, 19, 30, 0.96) 38%);
+  color: white;
+}
+
+.article-list--browse .article-row__body .meta {
+  color: #e2e8f0;
+  font-size: 0.76rem;
+  line-height: 1.3;
+}
+
+.article-list--browse .article-row h3 {
+  color: inherit;
+  font-size: clamp(0.95rem, 1.4vw, 1.15rem);
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+
+.article-list--browse .article-row p {
+  display: none;
+}
+
+.article-list--browse .article-row--text .article-row__body {
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 14px;
+  background: linear-gradient(145deg, #334155, #0f172a);
+  overflow: auto;
+}
+
+.article-list--browse .article-row:focus-visible {
+  outline: 3px solid var(--spark);
+  outline-offset: -3px;
+  z-index: 1;
+}
+
+.article-list--browse .muted-note {
+  grid-column: 1 / -1;
+  text-align: center;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .article-list--browse .article-row:not(.article-row--text) .article-row__body {
+    opacity: 0;
+    transition: opacity 180ms ease;
+  }
+
+  .article-list--browse .article-row:hover .article-row__body,
+  .article-list--browse .article-row:focus-visible .article-row__body {
+    opacity: 1;
+  }
+
+  .article-list--browse .article-row:hover img,
+  .article-list--browse .article-row:focus-visible img {
+    object-fit: contain;
+  }
+}
+
+@media (max-width: 540px) {
+  .article-list--browse {
+    width: calc(100vw - 16px);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .article-list--browse .article-row__body {
+    max-height: 100%;
+    padding: 24px 8px 8px;
+    overflow: auto;
+  }
+
+  .article-list--browse .article-row--text .article-row__body {
+    justify-content: flex-start;
+    padding: 10px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .article-list--browse .article-row__body {
+    transition: none !important;
+  }
+}
