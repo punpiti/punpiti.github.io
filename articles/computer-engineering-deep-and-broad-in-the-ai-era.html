@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>วิศวะคอมพ์จะไปทางไหน เมื่อ AI ทำงานคอมพ์ได้มากขึ้น</title>
+  <meta name="description" content="มุมมองว่าวิศวกรรมคอมพิวเตอร์ไปได้ทั้งทางลึกที่สร้างวิธีแก้โจทย์ใหม่ และทางกว้างที่เข้าใจงานของศาสตร์อื่น พร้อมแนวทางการเรียนรู้ทั้งสองทางที่ มก.">
+  <link rel="canonical" href="https://madlab.cpe.ku.ac.th/punpiti/articles/computer-engineering-deep-and-broad-in-the-ai-era.html">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="../assets/convergence.png">
+  <meta name="robots" content="index,follow">
+  <meta property="og:site_name" content="Punpiti Piamsa-nga">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="th_TH">
+  <meta property="og:title" content="วิศวะคอมพ์จะไปทางไหน เมื่อ AI ทำงานคอมพ์ได้มากขึ้น">
+  <meta property="og:description" content="มุมมองว่าวิศวกรรมคอมพิวเตอร์ไปได้ทั้งทางลึกที่สร้างวิธีแก้โจทย์ใหม่ และทางกว้างที่เข้าใจงานของศาสตร์อื่น พร้อมแนวทางการเรียนรู้ทั้งสองทางที่ มก.">
+  <meta property="og:url" content="https://madlab.cpe.ku.ac.th/punpiti/articles/computer-engineering-deep-and-broad-in-the-ai-era.html">
+  <meta property="og:image" content="https://madlab.cpe.ku.ac.th/punpiti/assets/computer-engineering-deep-and-broad-in-the-ai-era.jpg">
+  <meta property="og:image:width" content="761">
+  <meta property="og:image:height" content="600">
+  <meta property="og:image:alt" content="ภาพผู้เขียนกับลูกสาวที่ดอนเจดีย์ มีเจดีย์และอนุสาวรีย์อยู่ด้านหลัง">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="วิศวะคอมพ์จะไปทางไหน เมื่อ AI ทำงานคอมพ์ได้มากขึ้น">
+  <meta name="twitter:description" content="มุมมองว่าวิศวกรรมคอมพิวเตอร์ไปได้ทั้งทางลึกที่สร้างวิธีแก้โจทย์ใหม่ และทางกว้างที่เข้าใจงานของศาสตร์อื่น พร้อมแนวทางการเรียนรู้ทั้งสองทางที่ มก.">
+  <meta name="twitter:image" content="https://madlab.cpe.ku.ac.th/punpiti/assets/computer-engineering-deep-and-broad-in-the-ai-era.jpg">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "วิศวะคอมพ์จะไปทางไหน เมื่อ AI ทำงานคอมพ์ได้มากขึ้น", "description": "มุมมองว่าวิศวกรรมคอมพิวเตอร์ไปได้ทั้งทางลึกที่สร้างวิธีแก้โจทย์ใหม่ และทางกว้างที่เข้าใจงานของศาสตร์อื่น พร้อมแนวทางการเรียนรู้ทั้งสองทางที่ มก.", "datePublished": "2026-12-12T12:36:05+07:00", "dateModified": "2026-12-12", "mainEntityOfPage": "https://madlab.cpe.ku.ac.th/punpiti/articles/computer-engineering-deep-and-broad-in-the-ai-era.html", "author": {"@type": "Person", "name": "รองศาสตราจารย์ ดร.พันธุ์ปิติ เปี่ยมสง่า", "url": "https://madlab.cpe.ku.ac.th/punpiti/"}, "publisher": {"@type": "Organization", "name": "Punpiti Piamsa-nga", "url": "https://madlab.cpe.ku.ac.th/punpiti/"}, "image": ["https://madlab.cpe.ku.ac.th/punpiti/assets/computer-engineering-deep-and-broad-in-the-ai-era.jpg"], "inLanguage": "th"}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/archive-article.css?v=2">
+  <link rel="stylesheet" href="../assets/me-article.css">
+  <style>
+    :root {
+      --hero-title-max: 23ch;
+      --hero-subtitle-max: 60rem;
+    }
+  </style>
+  <script src="../assets/site-analytics.js?v=2" defer></script>
+</head>
+<body>
+  <main class="page">
+    <section class="frame">
+      <div class="inner">
+        <header class="topbar" data-me-article-header></header>
+        <section class="hero">
+          <div class="hero-kicker">Archive</div>
+          <h1>วิศวะคอมพ์จะไปทางไหน เมื่อ AI ทำงานคอมพ์ได้มากขึ้น</h1>
+          <div class="hero-subtitle">มุมมองว่าวิศวกรรมคอมพิวเตอร์ไปได้ทั้งทางลึกที่สร้างวิธีแก้โจทย์ใหม่ และทางกว้างที่เข้าใจงานของศาสตร์อื่น พร้อมแนวทางการเรียนรู้ทั้งสองทางที่ มก.</div>
+          <div class="meta-row">
+            <div class="pill">หมวด: AI วิศวกรรมคอมพิวเตอร์ และการศึกษา</div>
+            <div class="pill">วันที่โพสต์: 12 December 2026 เวลา 12:36 น.</div>
+            <div class="pill">ที่มา: Facebook post archive</div>
+          </div>
+          <div class="tag-row"><span class="tag">ai</span><span class="tag">computer-engineering</span><span class="tag">aiep</span><span class="tag">curriculum-development</span><span class="tag">interdisciplinary-research</span><span class="tag">future-of-work</span></div>
+        </section>
+        <section class="section">
+          <div class="section-title">Rewritten Post</div>
+          <div class="content-panel is-interactive">
+            <div class="rewrite-title">วิศวะคอมพ์จะไปทางไหน เมื่อ AI ทำงานคอมพ์ได้มากขึ้น</div>
+            <div class="lead-split">
+              <figure class="lead-figure">
+                <a class="figure-link" href="../assets/computer-engineering-deep-and-broad-in-the-ai-era.jpg" data-lightbox-image="../assets/computer-engineering-deep-and-broad-in-the-ai-era.jpg">
+                  <img class="post-image" src="../assets/computer-engineering-deep-and-broad-in-the-ai-era.jpg" alt="ภาพผู้เขียนกับลูกสาวที่ดอนเจดีย์ มีเจดีย์และอนุสาวรีย์อยู่ด้านหลัง" width="761" height="600">
+                </a>
+                <figcaption class="figure-caption">ภาพจากทริปฝึกขับรถกับลูกสาวที่ดอนเจดีย์ ตาม ป.ล. ของโพสต์ · คลิกเพื่อดูภาพขยายใหญ่</figcaption>
+              </figure>
+              <div class="intro-copy">
+                <p>ผมมองว่า AI จะเข้ามาเปลี่ยนงานเขียนโปรแกรมและงานออกแบบที่มีแบบแผนชัดก่อน ตั้งแต่ร่างโค้ดและวงจร ไปจนถึงตั้งค่าเครือข่ายและออกแบบโครงสร้างฐานข้อมูล ถ้าโจทย์ชัด มีตัวอย่าง และตรวจได้ว่าผลถูกต้องไหม เครื่องมือก็ช่วยทำงานเหล่านี้ได้มากขึ้นครับ</p>
+                <p>แล้วเหลืออะไรให้วิศวกรคอมพิวเตอร์ทำ ผมเห็นสองทาง คือ <span class="key-term">ลงลึกเพื่อคิดวิธีใหม่</span> และ <span class="key-term">ออกไปทำความเข้าใจงานของศาสตร์อื่น</span></p>
+              </div>
+            </div>
+            <h2>ทางลึก คิดวิธีใหม่และหาหลักฐานว่าวิธีนั้นดีกว่า</h2>
+            <p>เมื่อวิธีเดิมเอาโจทย์ไม่อยู่ วิศวกรอาจต้องคิดอัลกอริทึมหรือออกแบบระบบใหม่ AI ช่วยเสนอทางให้ลองได้ ส่วนเราต้องตัดสินใจว่าจะลองอะไร วัดผลอย่างไร และใช้หลักฐานอะไรบอกว่าวิธีใหม่ดีกว่าวิธีเดิม งานแบบนี้มีอยู่ แต่โจทย์ที่ต้องคิดอัลกอริทึมใหม่ไม่ได้เกิดขึ้นทุกวันครับ</p>
+            <h2>ทางกว้าง เข้าใจงานของคนอื่นจนช่วยตั้งโจทย์ได้</h2>
+            <p>คำว่า “บริการ” สำหรับผมคือเข้าไปเข้าใจงานของเขาพอจะช่วยตั้งโจทย์ เลือกวิธี และตรวจว่าผลใช้ได้จริง วิศวกรรมการเงินต้องรู้ว่ากำลังจำลองความเสี่ยงอะไร สารสนเทศการแพทย์ต้องรู้ว่าข้อมูลเกิดที่จุดไหนและใครจะใช้ เกษตรแม่นยำต้องเข้าใจว่าเซนเซอร์บอกอะไรได้ในแปลง งานภูมิสารสนเทศต้องดูความละเอียดและช่วงเวลาเมื่อซ้อนข้อมูล ส่วนแอนิเมชันต้องเข้าใจการเคลื่อนไหว แสง และจังหวะที่คนดูรับรู้</p>
+            <p>เครื่องให้อาหารปลามีแล้ว แต่ต้องถามคนข้างบ่อว่าบ่อนี้วันนี้ควรให้เท่าไรและจะดูอย่างไรว่าพอ ในงานอาหาร คนที่รู้เรื่องอาหารต้องช่วยบอกว่าสีที่กล้องเห็นใช้ตัดสินอะไรได้ และเรื่องไหนต้องตรวจในแล็บ ส่วนแบบจำลองแดดกับลมก็ต้องนึกถึงคนที่ปิดม่านเพราะแดดแยงตา หรือปิดหน้าต่างเพราะเสียงรถด้วยครับ</p>
+            <p>ศาสตร์วิศวกรรมอื่นก็มีโจทย์แบบเดียวกัน ตั้งแต่แยกว่าเครื่องสั่นเพราะเริ่มเสียหรือเปลี่ยนโหลด รู้ว่าเครื่องไหนหยุดไม่ได้ก่อนจัดการโซลาร์กับแบตเตอรี่ ดูว่าปรับกระบวนการได้แค่ไหนก่อนคุณภาพเปลี่ยน ไปจนถึงตรวจว่ารอยที่ AI เจอกระทบความแข็งแรงจริงไหม การจำลองสายการผลิตต้องรู้จุดที่งานค้าง การอ่านข้อมูลน้ำต้องรู้ที่มาของตัวอย่าง และการคาดการณ์ฝนต้องสัมพันธ์กับเวลาที่คนหน้างานใช้สั่งเดินเครื่องสูบน้ำหรือปรับประตูน้ำ</p>
+            <h2>เรียนพื้นฐานให้แน่น แล้วลองแก้โจทย์จริงสักเรื่อง</h2>
+            <p>นิสิตไม่จำเป็นต้องเรียนทุกศาสตร์ในสี่ปี สิ่งที่ผมอยากให้มีคือพื้นฐานการคำนวณ สถิติ การสร้างแบบจำลอง อัลกอริทึม และการออกแบบระบบ แล้วลองใช้กับโจทย์จริงเพื่อฝึกดูว่าต้องเรียนอะไรเพิ่ม คุยกับใคร และทดสอบสิ่งที่ทำขึ้นมาอย่างไร</p>
+            <p>ที่ มก. เราอยู่ใกล้คนที่รู้โจทย์จากการทำงานจริง ทางหนึ่งคือใช้ AIEP (AI-Integrated Engineering Program) นำความรู้ด้านคอมพิวเตอร์และ AI ไปให้นิสิตสาขาอื่น อีกทางคือพานิสิตวิศวะคอมพ์ออกไปเรียนกับคนหน้างาน แนวคิดนี้ต่อจาก <a href="why-study-computer-engineering-in-the-ai-era.html">แล้ววิศวกรรมคอมพิวเตอร์ยังควรเลือกเรียนไหม</a> ครับ</p>
+            <p>จำนวนคนเรียนวิศวะคอมพ์อาจเปลี่ยนตามตลาด แต่ถ้านิสิตคอมพ์เข้าใจงานคนอื่นลึกขึ้น และนิสิตสาขาอื่นใช้คอมพิวเตอร์แก้โจทย์ของตัวเองได้ดีขึ้น ผมมองว่าประเทศก็จะมีคนที่แก้ปัญหาได้มากขึ้นครับ</p>
+          </div>
+        </section>
+        <section class="section">
+          <div class="section-title">Original</div>
+          <div class="reference-panel">
+            <div class="reference-list">
+              <div>ลิงก์อ้างอิง:</div>
+              <a class="reference-link" href="https://www.facebook.com/punpiti/posts/pfbid02CEfjWUPhHTq7tsLaWKNNuGJCw5UQajQVzWU5rW5T3ZSrWYJ2TCasN76vp4PPmqdil" target="_blank" rel="noopener noreferrer" aria-label="เปิดโพสต์ต้นฉบับบน Facebook">f</a>
+              <a href="https://www.facebook.com/share/p/1HoA94t4ys/" target="_blank" rel="noopener noreferrer">ลิงก์แชร์โพสต์ต้นฉบับ</a>
+            </div>
+            <details class="original-toggle">
+              <summary>Original Facebook Post</summary>
+              <div class="original-text">วิศวะคอมพ์จะไปทางไหน เมื่อ AI ทำงานคอมพ์ได้มากขึ้น
+
+ถ้าถามผมว่างานคอมพิวเตอร์อะไรจะโดน AI disrupt ก่อน ผมว่างานเขียนโปรแกรมกับงานออกแบบที่มี pattern ชัด ๆ ครับ
+
+ลองไล่ดูตั้งแต่ Software, Hardware, Network ไปจนถึง Database เขียนโค้ด ร่างวงจร ทำ config ออกแบบ schema พอโจทย์ชัด มีตัวอย่างให้ดู แล้วบอกได้ว่าผลที่ถูกควรหน้าตาเป็นยังไง AI ก็ช่วยทำได้เยอะแล้ว
+
+ไล่ไปไล่มา อ้าว แล้วเหลืออะไรให้พวกผมทำบ้างวะเนี่ย 555
+
+ผมว่าไปได้สองทางครับ ไปทางลึก กับไปทางกว้าง
+
+ทางลึก คือไปเจอโจทย์ที่วิธีเดิมเอาไม่อยู่ ต้องคิดอัลกอริทึมหรือออกแบบระบบกันใหม่ GPT ช่วยเสนอทางให้ลองได้ แต่พอเป็นโจทย์ที่ยังไม่มีคำตอบชัด ๆ เราต้องคิดเองว่าจะลองอะไร จะวัดยังไง และจะรู้ได้ยังไงว่าวิธีใหม่ดีกว่าของเดิมจริง
+
+งานแบบนี้มีครับ แต่ในชีวิตประจำวันเราจะเจอโจทย์ที่ต้องคิดอัลกอริทึมใหม่กันวันละกี่ข้อ คนที่ไปทางนี้ผมว่าน่าจะเหมือนนักคณิตศาสตร์ทุกวันนี้แหละ พวกเราใช้เครื่องคิดเลขบวกเลขกันอยู่ทุกวัน ส่วนเขาทำอะไรกัน พอให้เล่า ฟังจบบางทีก็ยังไม่รู้ว่าเขาทำอะไรอยู่ดี 555
+
+ทางกว้าง คือวิศวกรรมคอมพิวเตอร์ต้องไป “บริการ” งานของคนอื่นมากขึ้นครับ คำว่าบริการในที่นี้หมายถึงเข้าไปทำความเข้าใจงานของเขาให้ลึกพอที่จะช่วยกันตั้งโจทย์ เลือกวิธีทำ และดูว่าผลที่ได้เอาไปใช้จริงได้ไหม
+
+งานแบบนี้มีให้เห็นอยู่แล้วครับ คนทำ Financial Engineering ต้องเข้าใจว่ากำลังจำลองความเสี่ยงอะไร คนทำ Medical Informatics ต้องรู้ว่าข้อมูลเกิดขึ้นตรงไหนในกระบวนการดูแลผู้ป่วย และคนหน้างานจะเอาผลไปใช้ตอนไหน คนทำ Precision Agriculture ต้องรู้ว่าข้อมูลจากเซนเซอร์บอกอะไรได้จริงในแปลง ส่วนงานภูมิสารสนเทศต้องรู้ว่าข้อมูลสองชุดเอามาซ้อนกันได้ไหม ถ้าความละเอียดหรือช่วงเวลาที่เก็บต่างกัน ไปถึง Animation Design ก็ยังต้องเข้าใจเรื่องการเคลื่อนไหว แสง และจังหวะที่คนดูจะรู้สึกจากภาพ
+
+เอาเรื่องใกล้ตัวอย่างประมงก็ได้ครับ เครื่องให้อาหารปลามีแล้ว แต่บ่อนี้ วันนี้ ควรให้เท่าไหร่ แล้วจะดูจากอะไรถึงรู้ว่าพอ ต้องไปถามคนที่ยืนอยู่ข้างบ่อ ทางอาหารก็คล้ายกัน เราใช้กล้องคัดชิ้นปลาได้ แต่คนอาหารต้องบอกว่าสีที่เห็นใช้ตัดสินอะไรได้บ้าง เรื่องไหนต้องตรวจในแล็บ ส่วนสถาปัตย์ เราจำลองแดดกับลมได้ พอไปดูอาคารจริง อ้าว คนปิดม่านเพราะแดดแยงตา แล้วก็ไม่เปิดหน้าต่างเพราะเสียงรถดัง 555
+
+ฝั่งวิศวกรรมด้วยกันเองก็เหมือนกันครับ เครื่องกลต้องแยกให้ออกว่าเครื่องสั่นเพราะเริ่มเสียหรือเพิ่งเปลี่ยนโหลด ไฟฟ้าต้องรู้ว่าเครื่องไหนหยุดไม่ได้ก่อนจะจัดการโซลาร์กับแบตเตอรี่ เคมีต้องรู้ว่าปรับกระบวนการได้แค่ไหนก่อนคุณภาพจะเปลี่ยน วัสดุต้องทดสอบว่ารอยที่ AI เจอมีผลต่อความแข็งแรงจริงไหม อุตสาหการต้องไปดูว่าของค้างตรงไหนก่อนจำลองสายการผลิต ส่วนสิ่งแวดล้อมต้องรู้ว่าตัวอย่างน้ำมาจากไหน และคนทำทรัพยากรน้ำต้องรู้ว่าพอเห็นฝนกำลังมา คนหน้างานมีเวลาสั่งเดินเครื่องสูบน้ำหรือปรับประตูน้ำแค่ไหน
+
+อ้าว แล้วจะให้เด็กคอมพ์เรียนทั้งหมดนี่เลยเหรอ
+
+จะไปเรียนหมดได้ยังไงล่ะครับ 555 อย่างที่ผมเขียนไปก่อนหน้านี้ เราต้องให้เด็กมีพื้นฐานร่วมที่แน่นพอจะไปต่อเองได้ ทั้งการคำนวณ สถิติ การสร้างแบบจำลอง อัลกอริทึม และการออกแบบระบบ แล้วให้เขาได้ลองใช้พื้นฐานพวกนี้กับโจทย์จริงสักเรื่อง จะได้รู้ว่าเวลาเดินเข้าไปในศาสตร์ที่ตัวเองยังไม่คุ้น ต้องไปเรียนอะไรเพิ่ม ต้องคุยกับใคร และจะทดสอบสิ่งที่ทำขึ้นมายังไง
+
+นี่แหละครับที่ผมมองว่าเป็นโอกาสของวิศวกรรมคอมพิวเตอร์ ม.เกษตรศาสตร์ เราอยู่ใกล้คนที่รู้เรื่องพวกนี้จากการทำงานจริง และหลายคนก็เป็นเพื่อนร่วมมหาวิทยาลัยเราเอง
+
+ทางหนึ่ง อย่างที่เรากำลังทำผ่าน AIEP (AI-Integrated Engineering Program) คือเอาความรู้ด้านคอมพิวเตอร์และ AI ไปให้เด็กสาขาอื่นใช้แก้ปัญหาในงานของเขาได้ อีกทางคือพาเด็กคอมพ์ออกไปเรียนกับคนที่รู้โจทย์จากหน้างาน ให้เขาได้เห็นว่าความรู้ที่เรียนมาเอาไปช่วยอะไรได้ และต้องเข้าใจอะไรเพิ่มถึงจะบริการเขาได้ตรงเรื่อง
+
+คนเรียนวิศวะคอมพ์อาจลดลงบ้าง ก็เป็นไปตามสภาพตลาดครับ แต่ผมเชื่อว่าคนเก่งที่ชอบทางนี้ก็ยังมาเรียนเหมือนเดิม ลองถามคนที่รับวิศวกรคอมพิวเตอร์เข้าทำงานดูครับ คนเก่งยังขาดอยู่ดี เรื่องนี้เป็นมานานแล้ว ตั้งแต่ก่อนมี AI เสียอีก
+
+ถ้าเด็กคอมพ์ของเราเข้าใจงานคนอื่นได้ลึกขึ้น แล้วเด็กสาขาอื่นก็ใช้คอมพิวเตอร์แก้ปัญหาในงานของตัวเองได้ดีขึ้น ต่อให้คนเข้าภาคคอมพ์น้อยลงบ้าง ผมว่าประเทศเราก็มีคนเก่งขึ้นครับ
+
+ป.ล. รูปไม่เกี่ยวครับ พาลูกสาวเติมชั่วโมงฝึกขับรถไปดอนเจดีย์ 555
+ป.ล.2 ฝากผู้ปกครองแนะนำบุตรหลานครับ วิศวคอมพ์ มก. ยังเป็นทางเลือกทีดีสำหรับคนเก่งและคนที่พร้อมจะเรียนรู้ครับ</div>
+            </details>
+          </div>
+        </section>
+        <section class="section">
+          <div class="section-title">บทความอื่นที่เกี่ยวข้อง</div>
+          <div class="reference-panel">
+            <div class="related-grid" data-related-articles data-current-slug="computer-engineering-deep-and-broad-in-the-ai-era" data-current-tags="ai,computer-engineering,aiep,curriculum-development,interdisciplinary-research,future-of-work"></div>
+          </div>
+        </section>
+        <footer class="footer" data-me-article-footer></footer>
+      </div>
+    </section>
+  </main>
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <div class="lightbox-dialog" role="dialog" aria-modal="true" aria-label="ภาพขยายใหญ่">
+      <button class="lightbox-close" id="lightboxClose" type="button" aria-label="ปิดภาพขยาย">×</button>
+      <img class="lightbox-image" id="lightboxImage" src="" alt="">
+    </div>
+  </div>
+  <script src="../assets/me-article-shell.js" defer></script>
+  <script src="../assets/articles-data.js?v=50" defer></script>
+  <script src="../assets/related-articles.js?v=2" defer></script>
+  <script src="../assets/archive-lightbox.js" defer></script>
+</body>
+</html>

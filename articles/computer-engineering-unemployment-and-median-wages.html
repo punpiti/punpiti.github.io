@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>วิศวะคอมพ์ว่างงานสูงเป็นอันดับสอง แต่ค่าจ้างสูงเป็นอันดับหนึ่ง</title>
+  <meta name="description" content="อ่านข้อมูลตลาดแรงงานผู้จบมหาวิทยาลัยสหรัฐฯ ปี 2024 เทียบอัตราว่างงาน ค่าจ้างมัธยฐาน และ Underemployment พร้อมสมมติฐานเรื่องทักษะและแนวทางพัฒนาวิศวกรคอมพิวเตอร์">
+  <link rel="canonical" href="https://madlab.cpe.ku.ac.th/punpiti/articles/computer-engineering-unemployment-and-median-wages.html">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="../assets/convergence.png">
+  <meta name="robots" content="index,follow">
+  <meta property="og:site_name" content="Punpiti Piamsa-nga">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="th_TH">
+  <meta property="og:title" content="วิศวะคอมพ์ว่างงานสูงเป็นอันดับสอง แต่ค่าจ้างสูงเป็นอันดับหนึ่ง">
+  <meta property="og:description" content="อ่านข้อมูลตลาดแรงงานผู้จบมหาวิทยาลัยสหรัฐฯ ปี 2024 เทียบอัตราว่างงาน ค่าจ้างมัธยฐาน และ Underemployment พร้อมสมมติฐานเรื่องทักษะและแนวทางพัฒนาวิศวกรคอมพิวเตอร์">
+  <meta property="og:url" content="https://madlab.cpe.ku.ac.th/punpiti/articles/computer-engineering-unemployment-and-median-wages.html">
+  <meta property="og:image" content="https://madlab.cpe.ku.ac.th/punpiti/assets/computer-engineering-unemployment-and-median-wages.jpg">
+  <meta property="og:image:width" content="720">
+  <meta property="og:image:height" content="600">
+  <meta property="og:image:alt" content="กราฟกระจาย 73 สาขาในสหรัฐฯ ปี 2024 วิศวกรรมคอมพิวเตอร์ว่างงาน 7.8% ค่าจ้างมัธยฐาน 90,000 ดอลลาร์ต่อปี วิทยาการคอมพิวเตอร์ 7.0% และ 87,000 ดอลลาร์">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="วิศวะคอมพ์ว่างงานสูงเป็นอันดับสอง แต่ค่าจ้างสูงเป็นอันดับหนึ่ง">
+  <meta name="twitter:description" content="อ่านข้อมูลตลาดแรงงานผู้จบมหาวิทยาลัยสหรัฐฯ ปี 2024 เทียบอัตราว่างงาน ค่าจ้างมัธยฐาน และ Underemployment พร้อมสมมติฐานเรื่องทักษะและแนวทางพัฒนาวิศวกรคอมพิวเตอร์">
+  <meta name="twitter:image" content="https://madlab.cpe.ku.ac.th/punpiti/assets/computer-engineering-unemployment-and-median-wages.jpg">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "วิศวะคอมพ์ว่างงานสูงเป็นอันดับสอง แต่ค่าจ้างสูงเป็นอันดับหนึ่ง", "description": "อ่านข้อมูลตลาดแรงงานผู้จบมหาวิทยาลัยสหรัฐฯ ปี 2024 เทียบอัตราว่างงาน ค่าจ้างมัธยฐาน และ Underemployment พร้อมสมมติฐานเรื่องทักษะและแนวทางพัฒนาวิศวกรคอมพิวเตอร์", "datePublished": "2026-12-19", "dateModified": "2026-12-21", "mainEntityOfPage": "https://madlab.cpe.ku.ac.th/punpiti/articles/computer-engineering-unemployment-and-median-wages.html", "author": {"@type": "Person", "name": "รองศาสตราจารย์ ดร.พันธุ์ปิติ เปี่ยมสง่า", "url": "https://madlab.cpe.ku.ac.th/punpiti/"}, "publisher": {"@type": "Organization", "name": "Punpiti Piamsa-nga", "url": "https://madlab.cpe.ku.ac.th/punpiti/"}, "image": ["https://madlab.cpe.ku.ac.th/punpiti/assets/computer-engineering-unemployment-and-median-wages.jpg"], "inLanguage": "th"}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/archive-article.css?v=2">
+  <link rel="stylesheet" href="../assets/me-article.css">
+  <style>
+    :root {
+      --hero-title-max: 23ch;
+      --hero-subtitle-max: 60rem;
+    }
+  </style>
+  <script src="../assets/site-analytics.js?v=2" defer></script>
+</head>
+<body>
+  <main class="page">
+    <section class="frame">
+      <div class="inner">
+        <header class="topbar" data-me-article-header></header>
+        <section class="hero">
+          <div class="hero-kicker">Archive</div>
+          <h1>วิศวะคอมพ์ว่างงานสูงเป็นอันดับสอง แต่ค่าจ้างสูงเป็นอันดับหนึ่ง</h1>
+          <div class="hero-subtitle">อ่านข้อมูลตลาดแรงงานผู้จบมหาวิทยาลัยสหรัฐฯ ปี 2024 เทียบอัตราว่างงาน ค่าจ้างมัธยฐาน และ Underemployment พร้อมสมมติฐานเรื่องทักษะและแนวทางพัฒนาวิศวกรคอมพิวเตอร์</div>
+          <div class="meta-row">
+            <div class="pill">หมวด: AI วิศวกรรมคอมพิวเตอร์ และการศึกษา</div>
+            <div class="pill">วันที่โพสต์: 19 December 2026 (โดยประมาณ จากข้อความ “2 วัน”)</div>
+            <div class="pill">ที่มา: Facebook post archive</div>
+          </div>
+          <div class="tag-row"><span class="tag">computer-engineering</span><span class="tag">ai</span><span class="tag">labor-market</span><span class="tag">future-of-work</span><span class="tag">higher-education</span><span class="tag">aiep</span></div>
+        </section>
+        <section class="section">
+          <div class="section-title">Rewritten Post</div>
+          <div class="content-panel is-interactive">
+            <div class="rewrite-title">วิศวะคอมพ์ว่างงานสูงเป็นอันดับสอง แต่ค่าจ้างสูงเป็นอันดับหนึ่ง</div>
+            <div class="lead-split">
+              <figure class="lead-figure">
+                <a class="figure-link" href="../assets/computer-engineering-unemployment-and-median-wages.jpg" data-lightbox-image="../assets/computer-engineering-unemployment-and-median-wages.jpg">
+                  <img class="post-image" src="../assets/computer-engineering-unemployment-and-median-wages.jpg" alt="กราฟกระจาย 73 สาขาในสหรัฐฯ ปี 2024 วิศวกรรมคอมพิวเตอร์ว่างงาน 7.8% ค่าจ้างมัธยฐาน 90,000 ดอลลาร์ต่อปี วิทยาการคอมพิวเตอร์ 7.0% และ 87,000 ดอลลาร์" width="720" height="600">
+                </a>
+                <figcaption class="figure-caption">กราฟที่ผู้เขียนจัดทำจากตาราง Outcomes by Major ของ New York Fed ฉบับ 4 กุมภาพันธ์ 2026 (ACS 2024) · คลิกเพื่อดูภาพขยายใหญ่</figcaption>
+              </figure>
+              <div class="intro-copy">
+                <p>เห็นคนแชร์ว่าวิศวกรรมคอมพิวเตอร์มีอัตราว่างงานสูงเป็นอันดับสองรองจากมานุษยวิทยา ผมจึงลองย้อนดูข้อมูลจาก <a href="https://www.newyorkfed.org/research/college-labor-market" target="_blank" rel="noopener noreferrer">The Labor Market for Recent College Graduates ของ Federal Reserve Bank of New York</a> แล้วนำข้อมูล American Community Survey ปี 2024 ของสหรัฐอเมริกา 73 สาขาวิชามาพล็อตกราฟเปรียบเทียบอัตราว่างงานกับค่ากลางของรายได้ต่อปีในช่วงวัยเริ่มต้นทำงาน</p>
+                <p>สิ่งที่น่าสนใจคือ <span class="key-term">วิศวกรรมคอมพิวเตอร์มีอัตราว่างงานสูงเป็นอันดับสอง และมีค่ากลางของรายได้สูงเป็นอันดับหนึ่ง</span> ในข้อมูลชุดเดียวกัน ส่วนวิทยาการคอมพิวเตอร์มีค่ากลางของรายได้สูงเป็นอันดับสอง</p>
+              </div>
+            </div>
+            <h2>ดูอัตราว่างงาน ค่าจ้าง และการทำงานในตำแหน่งที่ไม่ต้องใช้ปริญญาควบคู่กัน</h2>
+            <p>วิศวกรรมคอมพิวเตอร์และวิทยาการคอมพิวเตอร์อยู่มุมขวาบนของกราฟ มีทั้งอัตราว่างงานและค่ากลางของรายได้สูง ขณะที่หลายสาขาที่มีอัตราว่างงานสูงใกล้เคียงกันมีค่ากลางของรายได้ต่ำกว่า อัตรา <span class="key-term">Underemployment</span> ซึ่งหมายถึงสัดส่วนผู้มีงานทำในตำแหน่งที่โดยทั่วไปไม่ต้องใช้วุฒิปริญญาตรี ช่วยให้เห็นภาพอีกด้านหนึ่ง</p>
+            <div style="overflow-x: auto">
+              <table>
+                <caption>ข้อมูลสหรัฐอเมริกา ปี 2024 (ACS) จาก Outcomes by Major ฉบับเผยแพร่ 4 กุมภาพันธ์ 2026</caption>
+                <thead><tr><th scope="col">สาขา</th><th scope="col">ว่างงาน</th><th scope="col">ค่าจ้างมัธยฐานต่อปี (USD)</th><th scope="col">Underemployment</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">วิศวกรรมคอมพิวเตอร์</th><td>7.8%</td><td>90,000</td><td>15.8%</td></tr>
+                  <tr><th scope="row">วิทยาการคอมพิวเตอร์</th><td>7.0%</td><td>87,000</td><td>19.1%</td></tr>
+                  <tr><th scope="row">มานุษยวิทยา</th><td>7.9%</td><td>45,000</td><td>55.3%</td></tr>
+                  <tr><th scope="row">รวมทุกสาขา</th><td>4.2%</td><td>58,000</td><td>39.4%</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>วิศวกรรมคอมพิวเตอร์มี Underemployment ต่ำเป็นอันดับสี่จาก 73 สาขา มานุษยวิทยามีอัตราว่างงานเกือบเท่ากัน แต่มี Underemployment สูงถึง 55.3% และค่าจ้างมัธยฐานครึ่งหนึ่งของวิศวกรรมคอมพิวเตอร์ การดูตัวแปรทั้งสามช่วยให้เห็นลักษณะตลาดแรงงานได้กว้างขึ้นครับ</p>
+            <p>ตัวเลขว่างงานและ Underemployment ในตารางนี้ครอบคลุมผู้จบการศึกษาอายุ 22–27 ปี ที่มีวุฒิปริญญาตรีขึ้นไป ส่วนค่าจ้างมัธยฐานมาจากผู้ทำงานเต็มเวลาที่มีวุฒิปริญญาตรีเท่านั้น ทั้งหมดไม่นับผู้ที่กำลังศึกษาอยู่ ตามหมายเหตุของ New York Fed<br><a href="https://www.newyorkfed.org/medialibrary/research/interactives/data/college-labor-market/college-labor-outcomes-by-major-data.csv" target="_blank" rel="noopener noreferrer">ดาวน์โหลดข้อมูล Outcomes by Major (CSV)</a></p>
+            <h2>สมมติฐานที่ควรศึกษาต่อเกี่ยวกับทักษะและการหางาน</h2>
+            <p>ผมมองว่าวิศวกรรมคอมพิวเตอร์กำลังเปลี่ยนแปลง ความสามารถบางอย่างอาจมีความต้องการลดลง ขณะที่ทักษะบางประเภทอาจยังสร้างรายได้สูง มีสมมติฐานหลายอย่างที่น่าศึกษาต่อ</p>
+            <ul>
+              <li><span class="key-term">Skill Mismatch</span> — ทักษะของคนหางานอาจไม่ตรงกับสิ่งที่นายจ้างต้องการ</li>
+              <li><span class="key-term">Skill-biased Technological Change</span> — เทคโนโลยีอาจลดความต้องการทักษะบางประเภทและเพิ่มมูลค่าของทักษะอีกประเภทหนึ่ง</li>
+              <li><span class="key-term">Reservation Wage</span> — ผู้จบใหม่อาจเลือกใช้เวลาหางานนานขึ้นเพื่อรอค่าตอบแทนที่ยอมรับได้</li>
+              <li><span class="key-term">Entry Barrier</span> — นายจ้างอาจคาดหวังความสามารถขั้นต่ำจากวิศวกรจบใหม่สูงขึ้น</li>
+            </ul>
+            <p>ข้อมูลค่าจ้างสะท้อนเฉพาะกลุ่มที่มีงานทำและเป็นข้อมูล ณ ปีเดียว จึงยังบอกแนวโน้มค่าจ้างหรือพิสูจน์สมมติฐานเหล่านี้ไม่ได้ การนำไปอธิบายตลาดแรงงานไทยต้องมีข้อมูลของประเทศไทยเพิ่มเติม</p>
+            <h2>พัฒนาความสามารถของวิศวกรคอมพิวเตอร์ทั้งทางลึกและทางกว้าง</h2>
+            <p>ผมอยากให้วิศวกรคอมพิวเตอร์ลงลึกเพื่อแก้โจทย์วิศวกรรมคอมพิวเตอร์ที่ซับซ้อนขึ้น และขยายความรู้ไปแก้ปัญหาในศาสตร์อื่น ทางหลังเป็นเหตุผลหนึ่งของการทำ AI-Integrated Engineering Program (AIEP) ที่ มก. ตามที่เล่าไว้ในบทความก่อนหน้า</p>
+            <ul>
+              <li><a href="future-of-computer-engineering-domain-native-ai.html">วิศวกรรมคอมพิวเตอร์จะหดตัวไหม</a></li>
+              <li><a href="why-study-computer-engineering-in-the-ai-era.html">แล้ววิศวกรรมคอมพิวเตอร์ยังควรเลือกเรียนไหม</a></li>
+              <li><a href="computer-engineering-deep-and-broad-in-the-ai-era.html">วิศวะคอมพ์จะไปทางไหน เมื่อ AI ทำงานคอมพ์ได้มากขึ้น</a></li>
+              <li><a href="ai-ai-engineering-computer-engineering-aiep.html">AI, AI Engineering, Computer Engineering และ AI-Integrated Engineering ต่างกันยังไง</a></li>
+            </ul>
+            <p>ในฐานะคนทำงานด้านการศึกษา ผมให้ความสำคัญกับความสามารถของวิศวกรที่เราจะผลิต ทั้งประเภทและระดับทักษะ ควบคู่กับการพิจารณาจำนวนบัณฑิต เครื่องมือที่ทุกคนใช้ได้มีความสามารถเพิ่มขึ้นอยู่เรื่อย ๆ การผลิตบัณฑิตด้วยมาตรฐานความสามารถเดิมอาจไม่เพียงพอในอนาคต</p>
+            <p>ถ้าลูกหลานถามว่ายังควรเลือกเรียนไหม ผมตอบว่าควรเลือกเรียนครับ แล้วชวนเขาดูข้อมูลหลายตัวแปรเพื่อประกอบการตัดสินใจ</p>
+          </div>
+        </section>
+        <section class="section">
+          <div class="section-title">Original</div>
+          <div class="reference-panel">
+            <div class="reference-list">
+              <div>ลิงก์อ้างอิง:</div>
+              <a class="reference-link" href="https://www.facebook.com/punpiti/posts/pfbid02mYbm7FgxNqGgH7yEE3HEXKBTh8qjgQAnP44Shmc5mj2u9S8AumNDZWpP2RXT4PXXl" target="_blank" rel="noopener noreferrer" aria-label="เปิดโพสต์ต้นฉบับบน Facebook">f</a>
+              <a href="https://www.facebook.com/share/p/1ebj91fbey/" target="_blank" rel="noopener noreferrer">ลิงก์แชร์โพสต์ต้นฉบับ</a>
+            </div>
+            <details class="original-toggle">
+              <summary>Original Facebook Post</summary>
+              <div class="original-text">วิศวะคอมพ์ว่างงานสูงเป็นอันดับสอง แต่ค่าจ้างสูงเป็นอันดับหนึ่ง
+
+เห็นคนแชร์กันว่า วิศวกรรมคอมพิวเตอร์มีอัตราการว่างงานสูงเป็นอันดับสอง รองจาก Anthropology (มานุษยวิทยา)
+
+ผมเลยไปหาว่าที่มาของข้อมูลนี้มาจากไหน พบว่ามาจากรายงาน The Labor Market for Recent College Graduates ของ Federal Reserve Bank of New York ซึ่งใช้ข้อมูลการสำรวจประชากรของสหรัฐอเมริกาในปี 2024 เปรียบเทียบทั้งหมด 73 สาขาวิชา ดูข้อมูลต้นทางได้จากลิงก์ท้ายโพสต์ครับ
+
+---
+
+ผมลองเอาอัตราการว่างงานกับค่ากลางของรายได้ในวัยเริ่มต้นทำงาน (อายุ 22–27 ปี) ของแต่ละสาขามาพล็อตกราฟดู ได้กราฟตามภาพประกอบครับ
+
+มันก็น่าสนใจดีนะครับ ถึงจะตกงานกันกระจุยตามพาดหัวข่าว แต่วิศวกรรมคอมพิวเตอร์กลับมีค่ากลางของรายได้สูงเป็นอันดับหนึ่ง และวิทยาการคอมพิวเตอร์ก็เป็นอันดับสองของทั้ง 73 สาขา คือ 90,000 และ 87,000 ดอลลาร์ต่อปี ตามลำดับ
+
+จะเห็นว่าสองสาขานี้อยู่มุมขวาบนของกราฟ ขณะที่สาขาอื่น ๆ ที่มีอัตราการว่างงานสูงใกล้เคียงกัน ส่วนใหญ่อยู่มุมขวาล่าง
+
+แปลกดีไหมครับ
+
+---
+
+ยังมีอีกตัวแปรหนึ่งที่ไม่ได้เอามาพล็อตในกราฟ แต่น่าสนใจไม่แพ้กัน คือ Underemployment ซึ่งในรายงานนี้หมายถึงการทำงานในตำแหน่งที่โดยทั่วไปไม่จำเป็นต้องใช้วุฒิปริญญาตรี
+
+วิศวกรรมคอมพิวเตอร์มีอัตรา Underemployment เพียง 15.8% ต่ำเป็นอันดับสี่จากทั้งหมด 73 สาขา ส่วนวิทยาการคอมพิวเตอร์อยู่ที่ 19.1% ในขณะที่อัตรารวมทุกสาขาอยู่ที่ 39.4%
+
+หรือถ้าเปรียบเทียบกับมานุษยวิทยาที่มีอัตราการว่างงานเกือบเท่ากัน สาขานั้นมีอัตรา Underemployment ถึง 55.3% และมีค่ากลางของรายได้เพียงครึ่งหนึ่งของวิศวกรรมคอมพิวเตอร์
+
+ข้อมูลชุดเดียวกันนี่แหละครับ แต่ถ้าเราดูมากกว่าหนึ่งตัวแปร ภาพที่เราเห็นก็อาจแตกต่างไปจากพาดหัวข่าวพอสมควร
+
+---
+
+ช่วงสัปดาห์สองสัปดาห์ที่ผ่านมาผมเขียนเรื่องนี้ไว้หลายโพสต์ ทั้งเรื่องวิศวกรคอมพิวเตอร์กำลังจะหดตัวหรือไม่ ยังควรส่งลูกไปเรียนวิศวะคอมพ์ไหม รวมถึงความแตกต่างระหว่าง AI, AI Engineering, Computer Engineering และ AI-Integrated Engineering ถ้าสนใจก็ลองย้อนกลับไปอ่านกันดูนะครับ
+
+ประเด็นที่ผมพยายามจะสื่อมาตลอดคือ วิศวกรรมคอมพิวเตอร์จะไม่เหมือนเดิมแล้ว แต่ไม่ใช่ว่าจะหายไป ความสามารถบางอย่างที่เคยเป็นที่ต้องการอาจไม่เป็นที่ต้องการอีกต่อไป แต่ความสามารถส่วนที่ยังเป็นที่ต้องการก็อาจสร้างรายได้สูงมากอยู่ดี
+
+---
+
+ผมมองว่ามีสมมติฐานที่น่าสนใจกว่าการสรุปว่าอาชีพนี้กำลังจะหายไป เช่น
+
+▪️ Skill Mismatch — ความสามารถของคนที่กำลังหางานไม่ตรงกับความสามารถที่นายจ้างกำลังมองหา
+
+▪️ Skill-biased Technological Change — เทคโนโลยีลดความต้องการแรงงานที่มีทักษะบางประเภท แต่กลับเพิ่มมูลค่าของแรงงานที่มีทักษะอีกประเภทหนึ่ง
+
+▪️ Reservation Wage — คนจบใหม่อาจยอมใช้เวลาหางานนานขึ้น แทนที่จะรับงานที่มีค่าตอบแทนต่ำกว่าที่คาดหวัง
+
+▪️ Entry Barrier — นายจ้างอาจยกระดับความสามารถขั้นต่ำที่คาดหวังจากวิศวกรจบใหม่ให้สูงขึ้นกว่าแต่ก่อน
+
+อย่างไรก็ตาม ข้อมูลค่าจ้างเป็นข้อมูลของคนที่มีงานทำแล้ว และการที่ค่าจ้างสูงในปีหนึ่งก็ไม่ได้หมายความว่าค่าจ้างกำลังเพิ่มขึ้น ข้อมูลชุดนี้จึงยังไม่เพียงพอที่จะพิสูจน์สมมติฐานเหล่านี้ และเป็นข้อมูลของสหรัฐอเมริกา ไม่ใช่ของประเทศไทย
+
+---
+
+แต่ก็ย้อนกลับไปในสิ่งที่ผมเคยเขียนไว้ว่า วิศวกรคอมพิวเตอร์จำเป็นต้องขยายขีดความสามารถของตัวเองทั้งในแนวลึก คือสามารถแก้ปัญหาทางวิศวกรรมคอมพิวเตอร์ที่ซับซ้อนขึ้น และในแนวกว้าง คือสามารถนำความรู้ทางวิศวกรรมคอมพิวเตอร์ไปแก้ปัญหาในศาสตร์อื่น ๆ ได้ ซึ่งเรื่องหลังก็เป็นเหตุผลหนึ่งที่พวกเราทำ AI-Integrated Engineering Program (AIEP) ที่ มก. ครับ
+
+ในฐานะคนที่ทำงานด้านการศึกษา ผมว่าโจทย์ที่เราควรให้ความสนใจไม่ใช่เพียงว่าเราควรผลิตวิศวกรคอมพิวเตอร์มากขึ้นหรือน้อยลง แต่คือเราควรผลิตวิศวกรคอมพิวเตอร์ที่มีความสามารถแบบไหน และระดับไหน
+
+เพราะการผลิตบัณฑิตให้มีความสามารถเท่าเดิม ในขณะที่เครื่องมือที่ทุกคนมีให้ใช้มีความสามารถสูงขึ้นเรื่อย ๆ อาจไม่เพียงพออีกต่อไปแล้วครับ
+
+ถ้าลูกหลานถาม ตอบเลยครับ  &quot;ควรเลือกเรียน&quot; ก็วิเคราะห์ดูตัวแปรให้ครบ อย่าดูเฉพาะพาดหัวข่าวครับ</div>
+            </details>
+          </div>
+        </section>
+        <section class="section">
+          <div class="section-title">บทความอื่นที่เกี่ยวข้อง</div>
+          <div class="reference-panel">
+            <div class="related-grid" data-related-articles data-current-slug="computer-engineering-unemployment-and-median-wages" data-current-tags="computer-engineering,ai,labor-market,future-of-work,higher-education,aiep"></div>
+          </div>
+        </section>
+        <footer class="footer" data-me-article-footer></footer>
+      </div>
+    </section>
+  </main>
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <div class="lightbox-dialog" role="dialog" aria-modal="true" aria-label="ภาพขยายใหญ่">
+      <button class="lightbox-close" id="lightboxClose" type="button" aria-label="ปิดภาพขยาย">×</button>
+      <img class="lightbox-image" id="lightboxImage" src="" alt="">
+    </div>
+  </div>
+  <script src="../assets/me-article-shell.js" defer></script>
+  <script src="../assets/articles-data.js?v=54" defer></script>
+  <script src="../assets/related-articles.js?v=2" defer></script>
+  <script src="../assets/archive-lightbox.js" defer></script>
+</body>
+</html>

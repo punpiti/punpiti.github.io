@@ -1,5 +1,515 @@
 window.ARTICLES_DATA = [
   {
+    "slug": "ai-career-choice-productivity-and-capability",
+    "path": "./ai-career-choice-productivity-and-capability.html",
+    "archive_path": "articles/ai-career-choice-productivity-and-capability.html",
+    "title": "ถ้าไม่เรียนวิศวะคอมพ์ เพราะกลัว AI แล้วสาขาอื่นจะปลอดภัยกว่าเหรอครับ",
+    "summary": "มุมมองต่อการเลือกหลักสูตรเมื่อ AI เปลี่ยนตลาดแรงงาน ข้อมูลบัณฑิตสหรัฐฯ และโจทย์การศึกษาที่ต้องพัฒนาทั้งประสิทธิภาพและขีดความสามารถใหม่ของผู้เรียน",
+    "category": "AI วิศวกรรมคอมพิวเตอร์ และการศึกษา",
+    "date": "2026-12-21",
+    "date_is_estimated": true,
+    "source_date_label": "6 ชั่วโมง",
+    "display_date": "ประมาณ 21 December 2026",
+    "image_index": "assets/ai-career-choice-productivity-and-capability.jpg",
+    "image_alt": "กราฟสามมิติของตลาดแรงงาน 73 สาขาในสหรัฐฯ ปี 2024 แสดงอัตราว่างงาน Underemployment และค่าจ้างมัธยฐาน วิศวกรรมคอมพิวเตอร์ 7.8%, 15.8%, 90,000 ดอลลาร์ วิทยาการคอมพิวเตอร์ 7.0%, 19.1%, 87,000 ดอลลาร์",
+    "tags": [
+      "ai",
+      "computer-engineering",
+      "labor-market",
+      "future-of-work",
+      "higher-education",
+      "aiep"
+    ]
+  },
+  {
+    "slug": "computer-engineering-unemployment-and-median-wages",
+    "path": "./computer-engineering-unemployment-and-median-wages.html",
+    "archive_path": "articles/computer-engineering-unemployment-and-median-wages.html",
+    "title": "วิศวะคอมพ์ว่างงานสูงเป็นอันดับสอง แต่ค่าจ้างสูงเป็นอันดับหนึ่ง",
+    "summary": "อ่านข้อมูลตลาดแรงงานผู้จบมหาวิทยาลัยสหรัฐฯ ปี 2024 เทียบอัตราว่างงาน ค่าจ้างมัธยฐาน และ Underemployment พร้อมสมมติฐานเรื่องทักษะและแนวทางพัฒนาวิศวกรคอมพิวเตอร์",
+    "category": "AI วิศวกรรมคอมพิวเตอร์ และการศึกษา",
+    "date": "2026-12-19",
+    "date_is_estimated": true,
+    "source_date_label": "2 วัน",
+    "display_date": "ประมาณ 19 December 2026",
+    "image_index": "assets/computer-engineering-unemployment-and-median-wages.jpg",
+    "image_alt": "กราฟกระจาย 73 สาขาในสหรัฐฯ ปี 2024 วิศวกรรมคอมพิวเตอร์ว่างงาน 7.8% ค่าจ้างมัธยฐาน 90,000 ดอลลาร์ต่อปี วิทยาการคอมพิวเตอร์ 7.0% และ 87,000 ดอลลาร์",
+    "tags": [
+      "computer-engineering",
+      "ai",
+      "labor-market",
+      "future-of-work",
+      "higher-education",
+      "aiep"
+    ]
+  },
+  {
+    "slug": "capstone-project-real-world-problems",
+    "path": "./capstone-project-real-world-problems.html",
+    "archive_path": "articles/capstone-project-real-world-problems.html",
+    "title": "Capstone Project คืออะไร แล้วทำไมเราถึงไปชวนหน่วยงานต่าง ๆ มาให้โจทย์กับนิสิต",
+    "summary": "แนวทางนำโจทย์จริงจากหน่วยงานต่าง ๆ มาสู่โครงงานวิศวกรรมคอมพิวเตอร์ มก. พร้อมตัวอย่าง 12 โจทย์ ประโยชน์ต่อนิสิต อาจารย์ สังคม และแนวคิดร่วมกับ AIEP",
+    "category": "AI วิศวกรรมคอมพิวเตอร์ และการศึกษา",
+    "date": "2026-12-18",
+    "date_is_estimated": true,
+    "source_date_label": "3 วัน",
+    "display_date": "ประมาณ 18 December 2026",
+    "image_index": "assets/capstone-project-real-world-problems.jpg",
+    "image_alt": "บรรยากาศนิสิตวิศวกรรมคอมพิวเตอร์และเครื่องกล มก. นำเสนอโครงงานด้วยโปสเตอร์",
+    "tags": [
+      "capstone-project",
+      "computer-engineering",
+      "aiep",
+      "higher-education",
+      "industry-collaboration",
+      "interdisciplinary-research"
+    ]
+  },
+  {
+    "slug": "ai-ai-engineering-computer-engineering-aiep",
+    "path": "./ai-ai-engineering-computer-engineering-aiep.html",
+    "archive_path": "articles/ai-ai-engineering-computer-engineering-aiep.html",
+    "title": "AI, AI Engineering, Computer Engineering และ AI-Integrated Engineering ต่างกันยังไง แล้วทำไมเราถึงทำ AIEP ที่ มก.",
+    "summary": "เปรียบเทียบจุดเน้นของสี่หลักสูตรผ่านโจทย์สมมติโรงงานข้าวกล่องพร้อมอุ่น และเหตุผลของการสร้างวิศวกร AI ที่รู้ศาสตร์ของตนผ่าน AIEP ที่ มก.",
+    "category": "AI วิศวกรรมคอมพิวเตอร์ และการศึกษา",
+    "date": "2026-12-16",
+    "date_is_estimated": true,
+    "source_date_label": "5 วัน",
+    "display_date": "ประมาณ 16 December 2026",
+    "image_index": null,
+    "image_alt": "",
+    "tags": [
+      "ai",
+      "ai-engineering",
+      "computer-engineering",
+      "aiep",
+      "curriculum-development",
+      "interdisciplinary-research"
+    ]
+  },
+  {
+    "slug": "ai-engineer-at-ku-domain-native-aiep",
+    "path": "./ai-engineer-at-ku-domain-native-aiep.html",
+    "archive_path": "articles/ai-engineer-at-ku-domain-native-aiep.html",
+    "title": "AI Engineer @ KU เก่ง AI ในสาขาที่คุณรู้จริง",
+    "summary": "ชวนเรียนศาสตร์ที่ชอบให้ลึกและใช้ AI กับโจทย์จริงของสาขานั้น ผ่านความร่วมมือระหว่างอาจารย์ต่างศาสตร์ วิชาเลือก AI และเส้นทาง AIEP 4+1",
+    "category": "AI วิศวกรรมคอมพิวเตอร์ และการศึกษา",
+    "date": "2026-12-13",
+    "display_date": "13 December 2026 เวลา 16:00 น.",
+    "image_index": "assets/ai-engineer-at-ku-domain-native-aiep.jpg",
+    "image_alt": "นิสิตนำเสนอโครงงานที่บูธในงาน Senior Project Showcases ของสี่ภาควิชา",
+    "tags": [
+      "ai",
+      "aiep",
+      "curriculum-development",
+      "interdisciplinary-research",
+      "kasetsart-university",
+      "computer-engineering"
+    ]
+  },
+  {
+    "slug": "computer-engineering-deep-and-broad-in-the-ai-era",
+    "path": "./computer-engineering-deep-and-broad-in-the-ai-era.html",
+    "archive_path": "articles/computer-engineering-deep-and-broad-in-the-ai-era.html",
+    "title": "วิศวะคอมพ์จะไปทางไหน เมื่อ AI ทำงานคอมพ์ได้มากขึ้น",
+    "summary": "มุมมองว่าวิศวกรรมคอมพิวเตอร์ไปได้ทั้งทางลึกที่สร้างวิธีแก้โจทย์ใหม่ และทางกว้างที่เข้าใจงานของศาสตร์อื่น พร้อมแนวทางการเรียนรู้ทั้งสองทางที่ มก.",
+    "category": "AI วิศวกรรมคอมพิวเตอร์ และการศึกษา",
+    "date": "2026-12-12",
+    "display_date": "12 December 2026 เวลา 12:36 น.",
+    "image_index": "assets/computer-engineering-deep-and-broad-in-the-ai-era.jpg",
+    "image_alt": "ภาพผู้เขียนกับลูกสาวที่ดอนเจดีย์ มีเจดีย์และอนุสาวรีย์อยู่ด้านหลัง",
+    "tags": [
+      "ai",
+      "computer-engineering",
+      "aiep",
+      "curriculum-development",
+      "interdisciplinary-research",
+      "future-of-work"
+    ]
+  },
+  {
+    "slug": "pla-ngian-sashimi-tasting-note",
+    "path": "./pla-ngian-sashimi-tasting-note.html",
+    "archive_path": "articles/pla-ngian-sashimi-tasting-note.html",
+    "title": "ปลาเงี่ยน ซาซิมิปลาหลังเขียว",
+    "summary": "บันทึกสั้น ๆ จากการลองซาซิมิปลาหลังเขียว เมนูชื่อชวนสงสัยที่คณบดีคณะประมงแนะนำ",
+    "category": "บันทึกชีวิตและอาหาร",
+    "date": "2026-12-11",
+    "display_date": "11 December 2026 เวลา 18:30 น.",
+    "image_index": "assets/pla-ngian-sashimi-tasting-note.jpg",
+    "image_alt": "ชิ้นปลาหลังเขียวแล่วางบนจาน มีถ้วยน้ำจิ้มอยู่ด้านหลัง",
+    "tags": [
+      "food",
+      "sashimi",
+      "fisheries",
+      "personal-notes"
+    ]
+  },
+  {
+    "slug": "ku-dean-selection-staff-feedback",
+    "path": "./ku-dean-selection-staff-feedback.html",
+    "archive_path": "articles/ku-dean-selection-staff-feedback.html",
+    "title": "สรรหาคณบดี มก. อยากเห็นคณะไปทางไหน ขอให้ช่วยกันบอก",
+    "summary": "ข้อชวนให้บุคลากรสะท้อนโจทย์ของคณะและให้ความเห็นต่อแนวทางของผู้สมัครด้วยหลักเดียวกัน พร้อมอ่านคำชี้แจงเรื่องการใช้ข้อมูลก่อนตอบ",
+    "category": "ธรรมาภิบาลมหาวิทยาลัยและการสรรหา",
+    "date": "2026-12-11",
+    "display_date": "11 December 2026 เวลา 16:37 น.",
+    "image_index": "assets/ku-dean-selection-staff-feedback.jpg",
+    "image_alt": "ภาพผู้เขียนนั่งฟังการเสนอวิสัยทัศน์ของผู้สมัครคณบดีคณะวิศวกรรมศาสตร์ มีลายน้ำสำนักงานสภามหาวิทยาลัยเกษตรศาสตร์",
+    "tags": [
+      "university-governance",
+      "dean-selection",
+      "staff-feedback",
+      "data-privacy",
+      "kasetsart-university"
+    ]
+  },
+  {
+    "slug": "why-study-computer-engineering-in-the-ai-era",
+    "path": "./why-study-computer-engineering-in-the-ai-era.html",
+    "archive_path": "articles/why-study-computer-engineering-in-the-ai-era.html",
+    "title": "แล้ววิศวกรรมคอมพิวเตอร์ยังควรเลือกเรียนไหม",
+    "summary": "มุมมองต่อพื้นฐานการเรียนวิศวกรรมคอมพิวเตอร์ในยุค AI และบทบาทของวิศวกรที่ใช้ความรู้ด้านคอมพิวเตอร์ไปทำความเข้าใจปัญหาในศาสตร์อื่น",
+    "category": "AI วิศวกรรมคอมพิวเตอร์ และการศึกษา",
+    "date": "2026-12-11",
+    "display_date": "11 December 2026 เวลา 08:23 น.",
+    "image_index": "assets/why-study-computer-engineering-in-the-ai-era.jpg",
+    "image_alt": "ภาพผู้เขียนยืนข้างป้ายภาควิชาวิศวกรรมคอมพิวเตอร์ คณะวิศวกรรมศาสตร์ มหาวิทยาลัยเกษตรศาสตร์",
+    "tags": [
+      "ai",
+      "computer-engineering",
+      "higher-education",
+      "curriculum-development",
+      "future-of-work",
+      "fisheries"
+    ]
+  },
+  {
+    "slug": "future-of-computer-engineering-domain-native-ai",
+    "path": "./future-of-computer-engineering-domain-native-ai.html",
+    "archive_path": "articles/future-of-computer-engineering-domain-native-ai.html",
+    "title": "วิศวกรรมคอมพิวเตอร์จะหดตัวไหม",
+    "summary": "มุมมองต่อการเรียนวิศวกรรมคอมพิวเตอร์ในยุค AI เมื่อคนที่รู้โจทย์ในสาขาของตัวเองทำต้นแบบได้ และวิศวกรช่วยต่อยอดให้ระบบใช้ได้จริงในหลายบริบท",
+    "category": "AI วิศวกรรมคอมพิวเตอร์ และการศึกษา",
+    "date": "2026-12-09",
+    "display_date": "9 December 2026 เวลา 22:56 น.",
+    "image_index": "assets/future-of-computer-engineering-domain-native-ai.jpg",
+    "image_alt": "ท้องฟ้าสีส้มยามเย็นสะท้อนบนผืนน้ำ มีแนวต้นไม้และต้นมะพร้าวอยู่ฝั่งตรงข้าม",
+    "tags": [
+      "ai",
+      "computer-engineering",
+      "aiep",
+      "fisheries",
+      "curriculum-development",
+      "future-of-work"
+    ]
+  },
+  {
+    "slug": "aiep-fisheries-native-ai-engineering",
+    "path": "./aiep-fisheries-native-ai-engineering.html",
+    "archive_path": "articles/aiep-fisheries-native-ai-engineering.html",
+    "title": "AIEP × คณะประมง อยากได้วิศวกร AI ที่เป็น “ประมง Native”",
+    "summary": "บันทึกการหารือเรื่องพื้นฐาน AI สำหรับนิสิตประมงและแนวทางต่อยอดระดับปริญญาโท พร้อมตัวอย่างเชื่อมประมง วิศวกรรมอุตสาหการ และวิทยาศาสตร์อาหาร",
+    "category": "AI และการพัฒนาหลักสูตร",
+    "date": "2026-12-08",
+    "display_date": "8 December 2026 เวลา 20:02 น.",
+    "image_index": "assets/aiep-fisheries-native-ai-engineering.jpg",
+    "image_alt": "ภาพสร้างด้วย AI รูปปลาที่เชื่อมการวิเคราะห์ภาพ การตรวจในแล็บ สายพานชิ้นปลา และซูชิ",
+    "tags": [
+      "ai",
+      "aiep",
+      "fisheries",
+      "curriculum-development",
+      "food-science",
+      "industrial-engineering"
+    ]
+  },
+  {
+    "slug": "academic-lifetime-cashflow-prompt-guide",
+    "path": "./academic-lifetime-cashflow-prompt-guide.html",
+    "archive_path": "articles/academic-lifetime-cashflow-prompt-guide.html",
+    "title": "พรอมป์วางแผนเงินตลอดชีวิตสำหรับอาจารย์",
+    "summary": "วิธีใช้พรอมป์ให้ AI ที่รันโค้ดได้ช่วยทำตารางเงินรายเดือนถึงอายุ 95 ปี พร้อมทดสอบเหตุการณ์ที่อาจกระทบแผนเกษียณ",
+    "category": "ครอบครัวและการวางแผนเกษียณ",
+    "date": "2026-12-07",
+    "display_date": "7 December 2026 เวลา 02:12 น.",
+    "image_index": null,
+    "image_alt": "",
+    "tags": [
+      "retirement-planning",
+      "household-finance",
+      "cash-flow",
+      "ai",
+      "academic-career"
+    ]
+  },
+  {
+    "slug": "family-retirement-monthly-cash-flow",
+    "path": "./family-retirement-monthly-cash-flow.html",
+    "archive_path": "articles/family-retirement-monthly-cash-flow.html",
+    "title": "แปดข้อสังเกตจากการวางแผนเงินเกษียณของครอบครัวหนึ่ง",
+    "summary": "กรณีศึกษาของครอบครัวข้าราชการที่ลองทำแผนเงินรายเดือน เพื่อดูผลของรายจ่ายก้อนใหญ่ บำนาญคงที่ เงินเฟ้อ และค่าใช้จ่ายเมื่อจำเป็นต้องมีผู้ดูแล",
+    "category": "ครอบครัวและการวางแผนเกษียณ",
+    "date": "2026-12-06",
+    "display_date": "6 December 2026 เวลา 13:59 น.",
+    "image_index": null,
+    "image_alt": "",
+    "tags": [
+      "retirement-planning",
+      "household-finance",
+      "cash-flow",
+      "inflation",
+      "long-term-care"
+    ]
+  },
+  {
+    "slug": "public-private-research-investment-national-capability",
+    "path": "./public-private-research-investment-national-capability.html",
+    "archive_path": "articles/public-private-research-investment-national-capability.html",
+    "title": "ลงทุนวิจัยร่วมกับเอกชน ประเทศไทยได้อะไร",
+    "summary": "ข้อเสนอให้รัฐลงทุนพัฒนาคนและขีดความสามารถของประเทศ รับความเสี่ยงช่วงต้น และกำหนดประโยชน์ต่อสาธารณะเมื่อร่วมลงทุนกับเอกชน",
+    "category": "นโยบายวิจัยและประโยชน์สาธารณะ",
+    "date": "2026-12-02",
+    "display_date": "2 December 2026 เวลา 13:46 น.",
+    "image_index": null,
+    "image_alt": "",
+    "tags": [
+      "research-policy",
+      "public-investment",
+      "private-sector-investment",
+      "public-benefit",
+      "research-capacity"
+    ]
+  },
+  {
+    "slug": "academic-career-workload-resources-and-evaluation",
+    "path": "./academic-career-workload-resources-and-evaluation.html",
+    "archive_path": "articles/academic-career-workload-resources-and-evaluation.html",
+    "title": "เรื่องควรรู้สำหรับคนที่ยังอยากเป็นอาจารย์มหาวิทยาลัย",
+    "summary": "ข้อสังเกตเรื่องงานสอน งานวิจัย ค่าตีพิมพ์ และค่าตอบแทน เมื่อภาระงานที่ได้รับ เวลาและทรัพยากรที่มี ต้องสัมพันธ์กับเกณฑ์ประเมิน",
+    "category": "ชีวิตอาจารย์และนโยบายบุคลากรมหาวิทยาลัย",
+    "date": "2026-11-27",
+    "display_date": "27 November 2026 เวลา 12:15 น. (ปีตามบริบทของโพสต์)",
+    "image_index": "assets/academic-career-workload-resources-and-evaluation.jpg",
+    "image_alt": "แสงอาทิตย์สีทองเหนือแนวต้นมะพร้าวและผืนน้ำที่สะท้อนเงาต้นไม้",
+    "tags": [
+      "academic-career",
+      "faculty-workload",
+      "research-support",
+      "performance-evaluation",
+      "university-governance"
+    ]
+  },
+  {
+    "slug": "shrinking-student-cohorts-admission-monitoring",
+    "path": "./shrinking-student-cohorts-admission-monitoring.html",
+    "archive_path": "articles/shrinking-student-cohorts-admission-monitoring.html",
+    "title": "เมื่อรุ่นผู้เรียนเล็กลง มก. ควรติดตามอะไร",
+    "summary": "ข้อเสนอให้ติดตามผู้ผ่านเกณฑ์ต่อที่นั่งควบคู่ยอดขึ้นทะเบียน แยกตามหลักสูตร วิทยาเขต และรอบรับ เพื่อมองผลของรุ่นผู้เรียนที่เล็กลง",
+    "category": "นโยบายมหาวิทยาลัยและการรับนิสิต",
+    "date": "2026-11-24",
+    "display_date": "24 November 2026 เวลา 14:07 น. (ปีตามบริบทของโพสต์)",
+    "image_index": "assets/shrinking-student-cohorts-admission-monitoring.jpg",
+    "image_alt": "ภาพเปรียบเทียบฐานนักเรียน ม.6 รุ่นเข้ามหาวิทยาลัยปี 2569 จำนวน 453,072 คน กับค่าประมาณปี 2576 จำนวน 400,732 คน ภายใต้สมมติฐานประชากร",
+    "tags": [
+      "higher-education",
+      "student-admissions",
+      "demographic-change",
+      "university-governance",
+      "kasetsart-university"
+    ]
+  },
+  {
+    "slug": "student-wellbeing-council-discussion-follow-up",
+    "path": "./student-wellbeing-council-discussion-follow-up.html",
+    "archive_path": "articles/student-wellbeing-council-discussion-follow-up.html",
+    "title": "หลังประชุมสภา เรื่องสุขภาวะของนิสิตทุกวิทยาเขต",
+    "summary": "บันทึกหลังนำเรื่องสุขภาวะนิสิตเข้าสภามหาวิทยาลัย ขอบคุณกรรมการที่ร่วมอภิปราย ผู้บริหารที่ชี้แจงและรับฟัง และผู้ปฏิบัติงานดูแลนิสิตทุกวิทยาเขต",
+    "category": "สภามหาวิทยาลัยและคุณภาพชีวิตนิสิต",
+    "date": "2026-11-24",
+    "display_date": "24 November 2026 เวลา 09:05 น. (ปีตามบริบทของโพสต์)",
+    "image_index": "assets/student-wellbeing-council-discussion-follow-up.jpg",
+    "image_alt": "ภาพผู้เขียนนั่งประชุมสภามหาวิทยาลัย มีคอมพิวเตอร์และป้ายชื่ออยู่บนโต๊ะ",
+    "tags": [
+      "university-governance",
+      "student-wellbeing",
+      "campus-safety",
+      "digital-safety",
+      "kasetsart-university"
+    ]
+  },
+  {
+    "slug": "share-to-thrive-panel-photo-notes",
+    "path": "./share-to-thrive-panel-photo-notes.html",
+    "archive_path": "articles/share-to-thrive-panel-photo-notes.html",
+    "title": "ภาพจากวงเสวนา Publish or Perish สู่ Share to Thrive",
+    "summary": "บันทึกภาพจากวงเสวนาเรื่องการตีพิมพ์และการแบ่งปันข้อมูลวิจัย พร้อมขอบคุณสมาคมปัญญาประดิษฐ์ประเทศไทยผู้จัดงาน",
+    "category": "บันทึกกิจกรรมและการเสวนาวิชาการ",
+    "date": "2026-11-23",
+    "display_date": "23 November 2026 เวลา 23:07 น. (ปีตามบริบทของโพสต์)",
+    "image_index": "assets/share-to-thrive-panel-photo-notes.jpg",
+    "image_alt": "ภาพเวทีเสวนา Publish or Perish สู่ Share to Thrive และผู้เข้าฟังในห้องประชุม",
+    "tags": [
+      "open-science",
+      "research-data-management",
+      "academic-events",
+      "research-policy"
+    ]
+  },
+  {
+    "slug": "university-governance-multi-objective-optimization",
+    "path": "./university-governance-multi-objective-optimization.html",
+    "archive_path": "articles/university-governance-multi-objective-optimization.html",
+    "title": "การบริหารมหาวิทยาลัยในฐานะโจทย์หลายวัตถุประสงค์",
+    "summary": "มองการตัดสินใจของสภามหาวิทยาลัยผ่านเป้าหมายห้าด้าน และอธิบายว่าการผ่านเกณฑ์กับการลงมติรับรองบอกอะไรได้บ้างเมื่อเป้าหมายต้องแลกกัน",
+    "category": "ธรรมาภิบาลมหาวิทยาลัยและยุทธศาสตร์",
+    "date": "2026-11-22",
+    "display_date": "22 November 2026 เวลา 10:58 น. (ปีตามบริบทของโพสต์)",
+    "image_index": null,
+    "image_alt": "",
+    "tags": [
+      "university-governance",
+      "multi-objective-optimization",
+      "pareto-optimality",
+      "higher-education",
+      "strategy"
+    ]
+  },
+  {
+    "slug": "publish-or-perish-to-share-to-thrive",
+    "path": "./publish-or-perish-to-share-to-thrive.html",
+    "archive_path": "articles/publish-or-perish-to-share-to-thrive.html",
+    "title": "จาก Publish or Perish สู่ Share to Thrive",
+    "summary": "บันทึกวงเสวนา RDM-KG 2026 ว่าด้วยค่าตีพิมพ์ ใครได้ประโยชน์จากงานวิจัย และแรงจูงใจให้แบ่งปันข้อมูลที่คนอื่นนำไปใช้ต่อได้",
+    "category": "นโยบายวิจัยและวิทยาศาสตร์เปิด",
+    "date": "2026-11-21",
+    "display_date": "21 November 2026 เวลา 21:10 น.",
+    "image_index": "assets/publish-or-perish-to-share-to-thrive.jpg",
+    "image_alt": "สไลด์เปิดวงเสวนา RDM-KG 2026 จาก Publish or Perish สู่ Share to Thrive วันที่ 21 พฤศจิกายน 2569",
+    "tags": [
+      "open-science",
+      "research-data-management",
+      "apc",
+      "research-policy",
+      "public-benefit"
+    ]
+  },
+  {
+    "slug": "ai-for-research-engineering-faculty-workshop",
+    "path": "./ai-for-research-engineering-faculty-workshop.html",
+    "archive_path": "articles/ai-for-research-engineering-faculty-workshop.html",
+    "title": "AI for Research สำหรับอาจารย์คณะวิศวกรรมศาสตร์",
+    "summary": "บันทึกการอบรมเครื่องมือ AI สำหรับค้นหลักฐาน ตรวจองค์ประกอบงานวิจัย สร้างกราฟ และทำรายงาน พร้อมบทเรียนเรื่องพื้นฐานวิจัยและข้อจำกัดในห้องอบรม",
+    "category": "AI และการพัฒนาทักษะวิจัย",
+    "date": "2026-11-20",
+    "display_date": "20 November 2026 เวลา 21:46 น.",
+    "image_index": "assets/ai-for-research-engineering-faculty-workshop.jpg",
+    "image_alt": "ภาพหมู่คณาจารย์และผู้จัดกิจกรรมในห้องอบรม AI for Research ของคณะวิศวกรรมศาสตร์",
+    "tags": [
+      "ai",
+      "research-tools",
+      "research-methods",
+      "faculty-development",
+      "kasetsart-university"
+    ]
+  },
+  {
+    "slug": "student-wellbeing-and-safety-council-agenda",
+    "path": "./student-wellbeing-and-safety-council-agenda.html",
+    "archive_path": "articles/student-wellbeing-and-safety-council-agenda.html",
+    "title": "วาระ 5.1 สุขภาวะและความปลอดภัยของนิสิตทุกวิทยาเขต",
+    "summary": "ข้อเสนอต่อสภา มก. ให้ทุกวิทยาเขตมีมาตรฐานขั้นต่ำร่วมด้านสุขภาพ ความปลอดภัยทางกายภาพ และชีวิตดิจิทัล พร้อมกรอบติดตามผลหากสภาเห็นชอบ",
+    "category": "สภามหาวิทยาลัยและคุณภาพชีวิตนิสิต",
+    "date": "2026-11-17",
+    "display_date": "17 November 2026 เวลา 21:42 น.",
+    "image_index": "assets/student-wellbeing-and-safety-council-agenda.jpg",
+    "image_alt": "ภาพระเบียบวาระ 5.1 เรื่องยกระดับมาตรฐานการดูแลสุขภาวะและความปลอดภัยของนิสิตทุกวิทยาเขต",
+    "tags": [
+      "university-governance",
+      "student-wellbeing",
+      "campus-safety",
+      "digital-safety",
+      "kasetsart-university"
+    ]
+  },
+  {
+    "slug": "ku-urban-research-intelligence-privacy",
+    "path": "./ku-urban-research-intelligence-privacy.html",
+    "archive_path": "articles/ku-urban-research-intelligence-privacy.html",
+    "title": "KU Urban ปรับการเข้าถึงข้อมูลเพื่อความเป็นส่วนตัว",
+    "summary": "บันทึกการปรับ KU Urban ให้ค้นข้อมูลวิชาการทั่วไปได้ ขณะที่ข้อมูลการเงินที่เชื่อมโยงกับบุคคลจำกัดให้เจ้าของโปรไฟล์ดูผ่านการเข้าสู่ระบบ",
+    "category": "ข้อมูลวิจัยและความเป็นส่วนตัว",
+    "date": "2026-11-17",
+    "display_date": "17 November 2026 เวลา 20:36 น. (ปีตามบริบทของโพสต์)",
+    "image_index": "assets/ku-urban-research-intelligence-privacy.jpg",
+    "image_alt": "ภาพแนะนำ KU Urban Decision Intelligence สำหรับค้นหานักวิจัย โครงการ ผลงาน และแนวคิด",
+    "tags": [
+      "research-intelligence",
+      "data-privacy",
+      "open-data",
+      "kasetsart-university"
+    ]
+  },
+  {
+    "slug": "kuthesis-thesis-formatting",
+    "path": "./kuthesis-thesis-formatting.html",
+    "archive_path": "articles/kuthesis-thesis-formatting.html",
+    "title": "kuthesis เครื่องมือช่วยจัดรูปเล่มวิทยานิพนธ์ ม.เกษตรศาสตร์",
+    "summary": "เครื่องมือโอเพนซอร์สสำหรับทดลองจัดรูปเล่มวิทยานิพนธ์ ม.เกษตรศาสตร์ จาก Markdown เป็น PDF โดยใช้ AI ช่วย หรือใช้ LaTeX ได้โดยตรง",
+    "category": "ซอฟต์แวร์โอเพนซอร์สและการศึกษา",
+    "date": "2026-11-13",
+    "display_date": "13 November 2026 เวลา 04:04 น. (ปีตามบริบทของโพสต์)",
+    "image_index": "assets/kuthesis-thesis-formatting.jpg",
+    "image_alt": "ภาพแนะนำ kuthesis แสดงการจัดรูปเล่มจาก Markdown เป็น PDF และลิงก์สำหรับทดลองใช้",
+    "tags": [
+      "open-source",
+      "thesis",
+      "markdown",
+      "latex",
+      "ai",
+      "kasetsart-university"
+    ]
+  },
+  {
+    "slug": "exam-grading-body-at-desk-mind-in-bed",
+    "path": "./exam-grading-body-at-desk-mind-in-bed.html",
+    "archive_path": "articles/exam-grading-body-at-desk-mind-in-bed.html",
+    "title": "ตรวจข้อสอบ วิญญาณอยู่บนเตียง สังขารอยู่บนโต๊ะ",
+    "summary": "บันทึกขำปนเหนื่อยของคนตรวจข้อสอบ ทั้งห่วงนักเรียน กลัวตรวจผิด และเร่งส่งเกรด ก่อนคิดไปถึงวันที่ AI อาจมาบรรยายและตรวจข้อสอบแทน",
+    "category": "ชีวิตอาจารย์และการสอน",
+    "date": "2026-11-12",
+    "display_date": "12 November 2026 (ปีตามบริบทของโพสต์)",
+    "image_index": null,
+    "image_alt": "",
+    "tags": [
+      "teaching",
+      "assessment",
+      "academic-life",
+      "ai",
+      "higher-education"
+    ]
+  },
+  {
+    "slug": "agricultural-university-public-benefit-and-responsibility",
+    "path": "./agricultural-university-public-benefit-and-responsibility.html",
+    "archive_path": "articles/agricultural-university-public-benefit-and-responsibility.html",
+    "title": "มหาวิทยาลัยเกษตร เลือกสร้างประโยชน์เพื่อใคร",
+    "summary": "บทบาทสภามหาวิทยาลัยในการกำหนดประโยชน์สาธารณะของการสอน วิจัย และถ่ายทอดเทคโนโลยีเกษตร โดยพิจารณาผู้ได้รับประโยชน์ การเข้าถึง ผลกระทบ และความรับผิดชอบต่อสังคม",
+    "category": "นโยบายมหาวิทยาลัยและประโยชน์สาธารณะ",
+    "date": "2026-11-10",
+    "display_date": "10 November 2026 (ปีตามบริบทของโพสต์)",
+    "image_index": "assets/agricultural-university-public-benefit-and-responsibility.jpg",
+    "image_alt": "ภาพประกอบเกษตรกรกับนักวิจัยในแปลงผัก มีลำธาร อาคารมหาวิทยาลัย และผู้บริโภคอยู่ในพื้นที่เดียวกัน",
+    "tags": [
+      "higher-education",
+      "university-governance",
+      "public-benefit",
+      "agriculture",
+      "technology-transfer",
+      "sustainability"
+    ]
+  },
+  {
     "slug": "ai-economics-aiep-curriculum-research",
     "path": "./ai-economics-aiep-curriculum-research.html",
     "archive_path": "articles/ai-economics-aiep-curriculum-research.html",
