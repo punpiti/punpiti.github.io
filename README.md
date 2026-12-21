@@ -116,6 +116,7 @@ URL ที่ใช้งานจริงคือ `https://madlab.cpe.ku.ac.t
 - ช่องค้นหาใช้ทุกหมวดเป็นค่าเริ่มต้น และเลือกจำกัดเฉพาะหมวดปัจจุบันได้
 - รองรับการกรองด้วย query string เช่น `articles.html?tag=ai`, `articles.html?tag=talent-development`, `articles.html?tag=higher-education`
 - แต่ละบทความเป็น static HTML แยกไฟล์ใน `articles/`
+- ทุกหน้าของเว็บไซต์ส่วนตัวใช้ `assets/site-theme.css` และตัวเลือก System / Light / Dark จาก `assets/site-theme.js` ซึ่งต้องโหลดใน `<head>` ก่อน CSS สำหรับหน้าบทความใช้ `../assets/site-theme.js?v=1` และ `../assets/me-article.css?v=2` พร้อม `<body class="me-article-skin">`
 
 แนวทางการอีดิตเนื้อหา สืบต่อจาก `ARCHIVE_PAGE_TEMPLATE.md` ของเว็บเดิม:
 

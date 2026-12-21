@@ -1,0 +1,58 @@
+:root {
+  color-scheme: light dark;
+  --accent: light-dark(#475569, #a9bbd0);
+  --accent-deep: light-dark(#0f172a, #e2e8f0);
+  --accent-soft: light-dark(rgba(71, 85, 105, 0.1), rgba(169, 187, 208, 0.12));
+  --accent-line: light-dark(rgba(71, 85, 105, 0.2), rgba(169, 187, 208, 0.24));
+  --accent-underline: light-dark(rgba(71, 85, 105, 0.32), rgba(169, 187, 208, 0.5));
+  --spark: light-dark(#f59e0b, #f6b84c);
+  --spark-deep: light-dark(#b45309, #fbc66d);
+  --spark-soft: light-dark(rgba(245, 158, 11, 0.16), rgba(251, 198, 109, 0.12));
+  --spark-line: light-dark(rgba(245, 158, 11, 0.34), rgba(251, 198, 109, 0.3));
+  --heading: light-dark(#0f172a, #f1f5f9);
+  --ink: light-dark(#1f2937, #dce5ef);
+  --body-copy: light-dark(#2d4346, #cbd5e1);
+  --muted: light-dark(#64748b, #a3b2c5);
+  --line: light-dark(rgba(15, 23, 42, 0.13), rgba(184, 200, 216, 0.18));
+  --paper: light-dark(#fafaf9, #101720);
+  --soft: light-dark(#f3f4f6, #131d29);
+  --surface-subtle: light-dark(rgba(255, 255, 255, 0.6), #17212d);
+  --surface: light-dark(rgba(255, 255, 255, 0.74), #1b2634);
+  --surface-raised: light-dark(rgba(255, 255, 255, 0.88), #222e3e);
+  --surface-solid: light-dark(#ffffff, #1e2a39);
+  --header-surface: light-dark(rgba(251, 250, 247, 0.92), rgba(16, 23, 32, 0.94));
+  --on-accent: light-dark(#ffffff, #0f172a);
+  --on-spark-deep: light-dark(#ffffff, #111827);
+  --gold: light-dark(#a8a29e, #b8aa95);
+  --shadow: 0 22px 60px light-dark(rgba(31, 41, 55, 0.08), rgba(0, 0, 0, 0.3));
+  --ku-green: var(--accent);
+  --ku-green-deep: var(--accent-deep);
+  --blue-deep: var(--heading);
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+}
+
+.site-theme-select {
+  flex: 0 0 auto;
+  min-height: 36px;
+  padding: 0 8px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface-solid);
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.site-theme-select:focus-visible {
+  outline: 2px solid var(--spark);
+  outline-offset: 2px;
+}

@@ -65,6 +65,9 @@ def main():
         sources = [s for s in parser.sources if urlsplit(s).path.endswith("site-analytics.js")]
         if len(sources) != 1 or (page.parent / urlsplit(sources[0]).path).resolve() != analytics:
             errors.append(f"Expected one shared analytics script: {relative}")
+        themes = [s for s in parser.sources if urlsplit(s).path.endswith("site-theme.js")]
+        if len(themes) != 1 or (page.parent / urlsplit(themes[0]).path).resolve() != ROOT / "assets/site-theme.js":
+            errors.append(f"Expected one shared theme script: {relative}")
         checked += 1
     for error in errors:
         print("FAIL:", error)
