@@ -112,7 +112,8 @@ URL ที่ใช้งานจริงคือ `https://madlab.cpe.ku.ac.t
 
 - ข้อมูลรายการบทความอยู่ใน `assets/articles-data.js` ภายใต้ `window.ARTICLES_DATA`
 - `assets/me-articles.js` render รายการบทความลงใน `#article-list`
-- ค้นหาได้จากชื่อเรื่อง สรุป หมวด และ tag
+- ค้นหาได้จากชื่อเรื่อง สรุป หมวด tag และเนื้อหาบทความรวมถึง Original โดยใช้ดัชนี `assets/articles-search-index.json`
+- ช่องค้นหาใช้ทุกหมวดเป็นค่าเริ่มต้น และเลือกจำกัดเฉพาะหมวดปัจจุบันได้
 - รองรับการกรองด้วย query string เช่น `articles.html?tag=ai`, `articles.html?tag=talent-development`, `articles.html?tag=higher-education`
 - แต่ละบทความเป็น static HTML แยกไฟล์ใน `articles/`
 
@@ -135,9 +136,9 @@ URL ที่ใช้งานจริงคือ `https://madlab.cpe.ku.ac.t
 ภาพ Open Graph ควรเป็น 1200×630 ถ้าภาพบทความกว้างไม่ถึง 600px ให้ทำภาพแยกไว้ใน
 `assets/og/<slug>.jpg` แล้วชี้ `og:image` และ `twitter:image` ไปที่ภาพนั้น
 
-หลังแก้ registry ให้รัน `python3 scripts/render_article_index.py` เพื่อสร้างรายการ
-บทความใน HTML ด้วย หน้า Articles จึงเปิดอ่านและมีลิงก์ครบแม้ไม่รัน JavaScript
-ส่วนการค้นหาและตัวกรองยังใช้ JavaScript ตามเดิม ตัวตรวจบทความจะตรวจว่ารายการนี้ตรงกับ registry
+หลังแก้ registry หรือเนื้อหาบทความ ให้รัน `python3 scripts/render_article_index.py` เพื่อสร้างรายการ
+บทความใน HTML และดัชนีค้นหา `assets/articles-search-index.json` แล้วเผยแพร่ทั้ง `articles.html` และไฟล์ดัชนี
+หน้า Articles จึงเปิดอ่านและมีลิงก์ครบแม้ไม่รัน JavaScript ตัวตรวจบทความจะตรวจทั้งรายการและดัชนีค้นหา
 
 การค้นพบผ่าน search engine ต้องประกาศ sitemap จาก `/robots.txt` ที่รากของโดเมน
 ไฟล์ `/punpiti/robots.txt` ใช้แทนไฟล์ที่รากไม่ได้ สำหรับ Madlab ใช้

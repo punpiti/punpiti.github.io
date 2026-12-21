@@ -973,10 +973,44 @@ h1 {
   background: #fff;
 }
 
+.article-search-row {
+  display: flex;
+  align-items: stretch;
+  gap: 8px;
+  min-width: 0;
+}
+
+.article-search-row input {
+  flex: 1;
+  min-width: 0;
+  transition: border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.article-search-row input:focus {
+  border-color: var(--accent);
+  outline: none;
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+.article-search-row select {
+  min-height: 44px;
+  max-width: 46%;
+  border: 1px solid var(--accent-line);
+  border-radius: 8px;
+  padding: 0 8px;
+  font: inherit;
+  font-weight: 600;
+  color: var(--accent-deep);
+  background: var(--white);
+}
+
+
 .filter-status {
   color: var(--spark-deep);
   font-size: 0.94rem;
   font-weight: 700;
+  min-height: 1.5em;
+  font-variant-numeric: tabular-nums;
 }
 
 .filter-status a {
@@ -1544,4 +1578,12 @@ h1 {
   font-weight: 700;
   line-height: 1.35;
   overflow-wrap: anywhere;
+}
+
+/* Temporary copies let outgoing tiles fade while the remaining cards move. */
+.article-list--browse .article-row--leaving {
+  position: fixed;
+  z-index: 8;
+  pointer-events: none;
+  transform-origin: center;
 }

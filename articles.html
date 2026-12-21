@@ -24,9 +24,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/site.css?v=13">
+  <link rel="stylesheet" href="assets/site.css?v=14">
   <script src="assets/articles-data.js?v=55" defer></script>
-  <script src="assets/me-articles.js?v=8" defer></script>
+  <script src="assets/me-articles.js?v=9" defer></script>
   <script src="assets/site-shell.js?v=2" defer></script>
   <script src="assets/site-analytics.js?v=2" defer></script>
 </head>
@@ -53,8 +53,14 @@
 
       <section class="article-tools" aria-label="ค้นหาบทความ">
         <label for="article-search">ค้นหาบทความ</label>
-        <input id="article-search" type="search" placeholder="ค้นจากชื่อเรื่อง หมวด หรือ tag">
-        <div id="article-filter-status" class="filter-status" hidden></div>
+        <div class="article-search-row">
+          <input id="article-search" type="search" placeholder="ค้นจากชื่อเรื่อง คำสำคัญ หรือเนื้อหาบทความ" autocomplete="off">
+          <select id="article-search-scope" aria-label="ขอบเขตการค้นหา" hidden>
+            <option value="all">ทุกหมวด</option>
+            <option value="topic">เฉพาะหมวดที่เลือก</option>
+          </select>
+        </div>
+        <div id="article-filter-status" class="filter-status" role="status" hidden></div>
         <div class="filter-chips" aria-label="ตัวกรองบทความ">
           <a href="articles.html">ทั้งหมด</a>
           <a href="articles.html?topic=education">การศึกษา</a>
@@ -74,7 +80,7 @@
     </div>
 
     <!-- BEGIN GENERATED ARTICLE LIST -->
-    <section id="article-list" class="article-list" aria-live="polite">
+    <section id="article-list" class="article-list" aria-live="polite" data-search-index="assets/articles-search-index.json?v=1b943aec3633">
       <a class="article-row" href="articles/ai-career-choice-productivity-and-capability.html">
         <img src="assets/ai-career-choice-productivity-and-capability.jpg" alt="กราฟสามมิติของตลาดแรงงาน 73 สาขาในสหรัฐฯ ปี 2024 แสดงอัตราว่างงาน Underemployment และค่าจ้างมัธยฐาน วิศวกรรมคอมพิวเตอร์ 7.8%, 15.8%, 90,000 ดอลลาร์ วิทยาการคอมพิวเตอร์ 7.0%, 19.1%, 87,000 ดอลลาร์" loading="lazy" decoding="async">
         <div class="article-row__body">
