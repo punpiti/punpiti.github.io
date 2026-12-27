@@ -1,0 +1,534 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script src="../assets/site-theme.js?v=1"></script>
+  <title>วิศวะคอมพ์จะอยู่รอดอย่างไร เมื่อ AI เขียนโปรแกรมได้</title>
+  <meta name="description" content="อนาคตของวิศวกรรมคอมพิวเตอร์จากคำถามของคนเลือกเรียน คนหางาน และคนสอน รวม 10 ตอนหลักกับบทความปูพื้นอีก 10 เรื่อง พร้อมลิงก์ Facebook ทุกตอน">
+  <link rel="canonical" href="https://madlab.cpe.ku.ac.th/punpiti/articles/computer-engineering.html">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="../assets/convergence.png">
+  <meta name="robots" content="index,follow">
+  <meta property="og:site_name" content="Punpiti Piamsa-nga">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="th_TH">
+  <meta property="og:title" content="วิศวะคอมพ์จะอยู่รอดอย่างไร เมื่อ AI เขียนโปรแกรมได้">
+  <meta property="og:description" content="อนาคตของวิศวกรรมคอมพิวเตอร์จากคำถามของคนเลือกเรียน คนหางาน และคนสอน รวม 10 ตอนหลักกับบทความปูพื้นอีก 10 เรื่อง พร้อมลิงก์ Facebook ทุกตอน">
+  <meta property="og:url" content="https://madlab.cpe.ku.ac.th/punpiti/articles/computer-engineering.html">
+  <meta property="og:image" content="https://madlab.cpe.ku.ac.th/punpiti/assets/why-study-computer-engineering-in-the-ai-era.jpg">
+  <meta property="og:image:width" content="800">
+  <meta property="og:image:height" content="600">
+  <meta property="og:image:alt" content="ภาพผู้เขียนยืนข้างป้ายภาควิชาวิศวกรรมคอมพิวเตอร์ คณะวิศวกรรมศาสตร์ มหาวิทยาลัยเกษตรศาสตร์">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="วิศวะคอมพ์จะอยู่รอดอย่างไร เมื่อ AI เขียนโปรแกรมได้">
+  <meta name="twitter:description" content="อนาคตของวิศวกรรมคอมพิวเตอร์จากคำถามของคนเลือกเรียน คนหางาน และคนสอน รวม 10 ตอนหลักกับบทความปูพื้นอีก 10 เรื่อง พร้อมลิงก์ Facebook ทุกตอน">
+  <meta name="twitter:image" content="https://madlab.cpe.ku.ac.th/punpiti/assets/why-study-computer-engineering-in-the-ai-era.jpg">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "วิศวะคอมพ์จะอยู่รอดอย่างไร เมื่อ AI เขียนโปรแกรมได้", "description": "อนาคตของวิศวกรรมคอมพิวเตอร์จากคำถามของคนเลือกเรียน คนหางาน และคนสอน รวม 10 ตอนหลักกับบทความปูพื้นอีก 10 เรื่อง พร้อมลิงก์ Facebook ทุกตอน", "datePublished": "2026-12-27", "dateModified": "2026-12-27", "mainEntityOfPage": "https://madlab.cpe.ku.ac.th/punpiti/articles/computer-engineering.html", "author": {"@type": "Person", "name": "รองศาสตราจารย์ ดร.พันธุ์ปิติ เปี่ยมสง่า", "url": "https://madlab.cpe.ku.ac.th/punpiti/"}, "publisher": {"@type": "Organization", "name": "Punpiti Piamsa-nga", "url": "https://madlab.cpe.ku.ac.th/punpiti/"}, "image": ["https://madlab.cpe.ku.ac.th/punpiti/assets/why-study-computer-engineering-in-the-ai-era.jpg"], "inLanguage": "th"}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/archive-article.css?v=2">
+  <link rel="stylesheet" href="../assets/me-article.css?v=2">
+  <style>
+    .series {
+      --hero-title-max: none;
+      --hero-subtitle-max: none;
+      --accent-text: light-dark(#9a4209, #ffca78);
+      --fb: light-dark(#1757b5, #92bfff);
+    }
+    .series .frame { overflow: clip; }
+    .series :is(a, button):focus-visible { outline: 3px solid var(--spark); outline-offset: 4px; }
+    .series .content-panel {
+      background: transparent;
+      border: 0;
+      margin: 0;
+      padding: 0;
+    }
+    .series-intro {
+      display: grid;
+      grid-template-columns: 1.38fr 1fr;
+      align-items: center;
+      gap: clamp(28px, 4vw, 64px);
+      padding: 44px 12px 34px;
+      border-bottom: 1px solid var(--line);
+    }
+    .series .hero-kicker, .series-count {
+      font-size: .91rem;
+      color: var(--accent-text);
+      font-weight: 600;
+      letter-spacing: .01em;
+    }
+    .series .hero-kicker { display: flex; flex-wrap: wrap; gap: 4px 16px; }
+    .series h1 {
+      font-size: clamp(2rem, 4.1vw, 3.4rem);
+      line-height: 1.24;
+      letter-spacing: -.025em;
+      text-wrap: balance;
+      margin: 14px 0 20px;
+    }
+    .series h1 span { display: inline-block; }
+    .series .content-panel p {
+      font-size: 1.08rem;
+      line-height: 1.82;
+      margin: 0 0 14px;
+    }
+    .series .lead-figure { position: relative; }
+    .series .post-image { border-radius: 19px; }
+    .series-tools {
+      margin-top: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px 20px;
+    }
+    .series-tools button, .series-tools a {
+      font: inherit;
+      font-size: .96rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .series-tools button {
+      border: 0;
+      background: var(--heading);
+      color: var(--surface-solid);
+      border-radius: 12px;
+      padding: 12px 17px;
+    }
+    .series-tools :is(a, button):hover { text-decoration: underline; text-underline-offset: 4px; }
+    .series-tools a { color: var(--fb); padding: 9px 0; }
+    .series-layout {
+      display: grid;
+      grid-template-columns: minmax(215px, 1fr) minmax(0, 3fr);
+      gap: clamp(32px, 5vw, 78px);
+      padding: 40px 12px 6px;
+      align-items: start;
+    }
+    .series-nav { position: sticky; top: 26px; }
+    .series-nav strong { display: block; color: var(--heading); margin-bottom: 12px; font-size: 1.15rem; }
+    .series-nav a {
+      display: grid;
+      grid-template-columns: 3.6rem 1fr;
+      gap: 9px;
+      padding: 13px 0;
+      border-top: 1px solid var(--line);
+      font-size: .99rem;
+      line-height: 1.55;
+      color: var(--ink);
+    }
+    .series-nav span { color: var(--accent-text); font-variant-numeric: tabular-nums; font-weight: 600; }
+    .series-nav a:hover, .series .entry-title:hover { color: var(--accent-text); }
+    .series-topic { scroll-margin-top: 22px; }
+    .series-topic + .series-topic { margin-top: 50px; }
+    .series .content-panel h2 {
+      margin: 4px 0 16px;
+      font-size: clamp(1.45rem, 2.5vw, 2rem);
+      line-height: 1.38;
+      letter-spacing: -.015em;
+      text-wrap: balance;
+    }
+    .series .content-panel blockquote {
+      border-inline-start: 4px solid var(--spark);
+      padding: 14px 22px;
+      margin: 25px 0;
+      background: var(--spark-soft);
+      border-radius: 0 12px 12px 0;
+      line-height: 1.7;
+      font-size: 1.21rem;
+      color: var(--heading);
+      font-weight: 600;
+    }
+    .series-list { list-style: none; padding: 0; margin: 24px 0 0; }
+    .series-list li {
+      display: grid;
+      grid-template-columns: 3.2rem minmax(0, 1fr);
+      gap: 12px;
+      padding: 18px 0 14px;
+      border-top: 1px solid var(--line);
+      scroll-margin-top: 16px;
+    }
+    .entry-no {
+      color: var(--accent-text);
+      font-size: 1.26rem;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+      line-height: 1.45;
+    }
+    .series-list h3 { margin: 0; color: var(--heading); font-size: 1.18rem; line-height: 1.5; }
+    .series .series-list p { margin: 5px 0 6px; font-size: 1rem; line-height: 1.72; color: var(--ink); }
+    .entry-actions { display: flex; align-items: center; column-gap: 18px; flex-wrap: wrap; }
+    .entry-actions a, .return { font-size: .94rem; color: var(--heading); font-weight: 600; padding: 8px 0; }
+    .entry-actions .facebook { color: var(--fb); }
+    .entry-actions a:hover, .return:hover, .series .entry-title:hover { text-decoration: underline; text-underline-offset: 4px; }
+    .entry-actions time { color: var(--muted); font-size: .9rem; margin-left: auto; }
+    .return { display: inline-block; margin-top: 14px; }
+    @media (max-width: 920px) {
+      .series-layout, .series-intro { grid-template-columns: 1fr; padding-inline: 0; }
+      .series-intro { gap: 22px; padding-block: 26px; }
+      .series .lead-figure { max-width: 480px; justify-self: center; }
+      .series-nav { position: static; }
+      .series-layout { padding-top: 25px; }
+    }
+    @media (max-width: 560px) {
+      .series h1 { font-size: clamp(1.5rem, 7.1vw, 2.3rem); }
+      .series .content-panel p { font-size: 1.02rem; }
+      .series .series-list p { font-size: .98rem; }
+      .series-list li { grid-template-columns: 2rem minmax(0, 1fr); gap: 4px; }
+      .series-list h3, .entry-no { font-size: 1.08rem; }
+      .entry-actions { gap: 0 15px; }
+      .entry-actions time { flex-basis: 100%; margin: 2px 0; }
+      .series .content-panel blockquote { padding: 14px 16px; font-size: 1.1rem; }
+      .series-topic + .series-topic { margin-top: 32px; }
+      .series-tools { gap: 4px 16px; }
+    }
+  </style>
+  <script src="../assets/site-analytics.js?v=2" defer></script>
+</head>
+<body class="me-article-skin series">
+  <main class="page" id="top">
+    <div class="frame">
+      <div class="inner">
+        <header class="topbar" data-me-article-header></header>
+        <article class="content-panel">
+          <header class="series-intro">
+            <div>
+              <div class="hero-kicker"><span>รวมบทความวิศวกรรมคอมพิวเตอร์</span> <span>10 ตอนหลัก · อ่านต่ออีก 10 เรื่อง</span></div>
+              <h1><span>วิศวะคอมพ์จะอยู่รอดอย่างไร</span> <span>เมื่อ AI เขียนโปรแกรมได้</span></h1>
+                <p>ถ้านิสิตวิศวะคอมพ์สองสามคนใช้ AI ช่วยทำโครงงาน จนทำงานบางส่วนที่เมื่อก่อนต้องจ้างบริษัทมาทำได้ อาจารย์อย่างผมก็คงดีใจครับ</p>
+                <p>ดีใจได้สักพักก็ต้องถามตัวเองต่อว่า ถ้าบริษัทที่เคยรับรุ่นพี่ไปเขียนโปรแกรมก็ใช้ AI เหมือนกัน พอเด็กกลุ่มนี้เรียนจบ เขาจะยังรับคนเท่าเดิมไหม</p>
+                <p>ผมคิดว่างานบางอย่างจะใช้คนน้อยลงจริงครับ แต่ผมยังเชียร์ให้เรียนวิศวะคอมพ์ เพราะยังมีทั้งโจทย์ที่ต้องคิดวิธีใหม่ให้คอมพิวเตอร์ทำได้ดีขึ้น และโจทย์ที่เราต้องออกไปเรียนรู้จากคนที่ทำงานอยู่ข้างบ่อปลาหรือในลานจอดรถหัวลาก</p>
+              <div class="series-tools">
+                <button type="button" id="copy-link" hidden aria-live="polite">คัดลอกลิงก์หน้านี้</button>
+                <a href="computer-engineering.txt" target="_blank" rel="noopener">ฉบับข้อความพร้อมลิงก์ Facebook ↗</a>
+              </div>
+            </div>
+            <figure class="lead-figure">
+              <a class="figure-link" href="../assets/why-study-computer-engineering-in-the-ai-era.jpg" data-lightbox-image="../assets/why-study-computer-engineering-in-the-ai-era.jpg" aria-label="ขยายภาพหน้าภาควิชาวิศวกรรมคอมพิวเตอร์">
+                <img class="post-image" src="../assets/why-study-computer-engineering-in-the-ai-era.jpg" width="800" height="600" alt="ภาพผู้เขียนยืนข้างป้ายภาควิชาวิศวกรรมคอมพิวเตอร์ คณะวิศวกรรมศาสตร์ มหาวิทยาลัยเกษตรศาสตร์">
+              </a>
+            </figure>
+          </header>
+          <div class="series-layout">
+            <nav class="series-nav" aria-label="สารบัญบทความ">
+              <strong>สารบัญ</strong>
+              <a href="#choice"><span>01–03</span>ยังควรเรียนไหม</a>
+              <a href="#work"><span>04–06</span>งานข้ามสาขา</a>
+              <a href="#jobs"><span>07–09</span>งานและค่าจ้าง</a>
+              <a href="#future"><span>10</span>บทสรุป 7 ข้อ</a>
+              <a href="#earlier"><span>11–20</span>บทความปูพื้น</a>
+            </nav>
+            <div class="series-body">
+              <section class="series-topic" id="choice">
+                <div class="series-count">ชุดหลักเดือนธันวาคม · ตอนที่ 01–03</div>
+                <h2>ยังควรเรียนวิศวะคอมพ์ไหม</h2>
+                <p>ถ้าลูกชอบคอมพิวเตอร์ ผมอยากชวนดูสองอย่างเวลาเลือกหลักสูตรครับ อย่างแรกคือเขาได้เรียนพื้นฐานอย่างอัลกอริทึม สถาปัตยกรรมคอมพิวเตอร์ และเครือข่ายลึกแค่ไหน อย่างที่สองคือลองเปิดดูโครงงานของรุ่นพี่ว่า ตอนเรียนจบเขาออกแบบอะไรได้เองบ้าง พอระบบทำงานผิดไปจากที่คิด เขารู้ได้อย่างไรว่าผิดตรงไหน แล้วเขาทดลองอะไรเพื่อหาคำตอบ</p>
+                <p>ผมเห็นทางไปต่อสองทางครับ <span class="key-term">ทางลึก</span>คือคิดอัลกอริทึมหรือออกแบบระบบใหม่เมื่อวิธีเดิมไปต่อไม่ได้ ส่วน<span class="key-term">ทางกว้าง</span>คือเรียนรู้งานของคนอื่นจนช่วยกันตั้งโจทย์ได้ บางงานก็ต้องไปทั้งสองทางพร้อมกัน</p>
+                <ol class="series-list" start="1">
+                  <li id="post-1">
+                    <span class="entry-no" aria-hidden="true">01</span>
+                    <div>
+                      <h3><a class="entry-title" href="./future-of-computer-engineering-domain-native-ai.html">วิศวกรรมคอมพิวเตอร์จะหดตัวไหม</a></h3>
+                      <p>งานตั้งค่าเครือข่ายเคยเปลี่ยนมาแล้วก่อนมี AI คราวนี้เมื่อเจ้าของปัญหาทำต้นแบบเองได้ งานส่วนไหนจะหายไป และส่วนไหนจะมาถึงมือวิศวกร</p>
+                      <div class="entry-actions">
+                        <a href="./future-of-computer-engineering-domain-native-ai.html" aria-label="อ่านบทความที่ 1 บนเว็บ">อ่านบนเว็บ →</a>
+                        <a class="facebook" href="https://www.facebook.com/punpiti/posts/pfbid02fHoKeQRY6iya6gLfDG1LRGNzy9re9WgeRjJNPcnk4Ei2fsNTpo5rPPkW4UwYX2til" target="_blank" rel="noopener noreferrer" aria-label="เปิดโพสต์ที่ 1 บน Facebook">Facebook ↗</a>
+                        <time datetime="2026-12-09">9 ธ.ค. 2569</time>
+                      </div>
+                    </div>
+                  </li>
+                  <li id="post-2">
+                    <span class="entry-no" aria-hidden="true">02</span>
+                    <div>
+                      <h3><a class="entry-title" href="./why-study-computer-engineering-in-the-ai-era.html">แล้ววิศวกรรมคอมพิวเตอร์ยังควรเลือกเรียนไหม</a></h3>
+                      <p>คนเรียนประมงกับคนเรียนคอมพิวเตอร์อาจมาทำระบบเดียวกันที่บ่อปลาได้ แล้วพื้นฐานแบบไหนที่เด็กวิศวะคอมพ์ควรติดตัวไปจากมหาวิทยาลัย</p>
+                      <div class="entry-actions">
+                        <a href="./why-study-computer-engineering-in-the-ai-era.html" aria-label="อ่านบทความที่ 2 บนเว็บ">อ่านบนเว็บ →</a>
+                        <a class="facebook" href="https://www.facebook.com/punpiti/posts/pfbid0y2ESRPJTptCVFTrkKPN2kQLiX7oVCs8GzoSrqfmDXoBwWX1NmUcAe7MK9TsHFnjql" target="_blank" rel="noopener noreferrer" aria-label="เปิดโพสต์ที่ 2 บน Facebook">Facebook ↗</a>
+                        <time datetime="2026-12-11">11 ธ.ค. 2569</time>
+                      </div>
+                    </div>
+                  </li>
+                  <li id="post-3">
+                    <span class="entry-no" aria-hidden="true">03</span>
+                    <div>
+                      <h3><a class="entry-title" href="./computer-engineering-deep-and-broad-in-the-ai-era.html">วิศวะคอมพ์จะไปทางไหน เมื่อ AI ทำงานคอมพ์ได้มากขึ้น</a></h3>
+                      <p>เจาะลึกถึงการคิดอัลกอริทึมใหม่ หรือขยายไปเรียนรู้งานของคนต่างสาขาจนช่วยกันตั้งโจทย์ได้ ทั้งสองทางต้องพิสูจน์ว่าวิธีที่เลือกใช้ได้จริง</p>
+                      <div class="entry-actions">
+                        <a href="./computer-engineering-deep-and-broad-in-the-ai-era.html" aria-label="อ่านบทความที่ 3 บนเว็บ">อ่านบนเว็บ →</a>
+                        <a class="facebook" href="https://www.facebook.com/punpiti/posts/pfbid02CEfjWUPhHTq7tsLaWKNNuGJCw5UQajQVzWU5rW5T3ZSrWYJ2TCasN76vp4PPmqdil" target="_blank" rel="noopener noreferrer" aria-label="เปิดโพสต์ที่ 3 บน Facebook">Facebook ↗</a>
+                        <time datetime="2026-12-12">12 ธ.ค. 2569</time>
+                      </div>
+                    </div>
+                  </li>
+                </ol>
+              </section>
+              <section class="series-topic" id="work">
+                <div class="series-count">ชุดหลักเดือนธันวาคม · ตอนที่ 04–06</div>
+                <h2>เมื่อคนเลี้ยงปลาเขียนโปรแกรมเองได้</h2>
+                <p>สมมติว่าคนประมงทำระบบดูภาพปลาแล้วบอกได้ว่าควรหยุดให้อาหารเมื่อไร เขาอาจไม่ต้องมาจ้างเราเขียนโปรแกรมตัวแรกให้แล้วครับ</p>
+                <p>ทีนี้พอเอาไปใช้อีกสิบบ่อ ทำไมบางบ่อถึงใช้ไม่ได้ แล้วถ้าค่าเครื่องแพงกว่าค่าอาหารปลาที่ประหยัดได้ เราจะออกแบบกันใหม่อย่างไร ผมอยากเห็นนิสิตวิศวะคอมพ์กับนิสิตประมงยืนเถียงกันเรื่องนี้อยู่ข้างบ่อตั้งแต่ยังเรียน</p>
+                <ol class="series-list" start="4">
+                  <li id="post-4">
+                    <span class="entry-no" aria-hidden="true">04</span>
+                    <div>
+                      <h3><a class="entry-title" href="./ai-engineer-at-ku-domain-native-aiep.html">AI Engineer @ KU เก่ง AI ในสาขาที่คุณรู้จริง</a></h3>
+                      <p>ถ้าน้ำขุ่นจนกล้องมองไม่เห็นปลา คนประมงอาจชวนลองใช้โซนาร์ตั้งแต่ก่อนเลือกโมเดล AI นี่คือประโยชน์ของการรู้จักงานที่จะทำให้ลึก</p>
+                      <div class="entry-actions">
+                        <a href="./ai-engineer-at-ku-domain-native-aiep.html" aria-label="อ่านบทความที่ 4 บนเว็บ">อ่านบนเว็บ →</a>
+                        <a class="facebook" href="https://www.facebook.com/punpiti/posts/10244246125593330" target="_blank" rel="noopener noreferrer" aria-label="เปิดโพสต์ที่ 4 บน Facebook">Facebook ↗</a>
+                        <time datetime="2026-12-13">13 ธ.ค. 2569</time>
+                      </div>
+                    </div>
+                  </li>
+                  <li id="post-5">
+                    <span class="entry-no" aria-hidden="true">05</span>
+                    <div>
+                      <h3><a class="entry-title" href="./ai-ai-engineering-computer-engineering-aiep.html">AI, AI Engineering, Computer Engineering และ AI-Integrated Engineering ต่างกันยังไง แล้วทำไมเราถึงทำ AIEP ที่ มก.</a></h3>
+                      <p>ใช้โรงงานข้าวกล่องพร้อมอุ่นเป็นโจทย์สมมติเดียวกัน แล้วลองแยกดูว่าสี่หลักสูตรฝึกให้คนมองปัญหาและออกแบบคำตอบต่างกันตรงไหน</p>
+                      <div class="entry-actions">
+                        <a href="./ai-ai-engineering-computer-engineering-aiep.html" aria-label="อ่านบทความที่ 5 บนเว็บ">อ่านบนเว็บ →</a>
+                        <a class="facebook" href="https://www.facebook.com/punpiti/posts/pfbid0K3aUz8T1wN4bVnd8a5uXczukxYXcgrQqYECiiAdhGTv3y5t2w6m2vMHQhjo725QZl" target="_blank" rel="noopener noreferrer" aria-label="เปิดโพสต์ที่ 5 บน Facebook">Facebook ↗</a>
+                        <time datetime="2026-12-16">ประมาณ 16 ธ.ค. 2569</time>
+                      </div>
+                    </div>
+                  </li>
+                  <li id="post-6">
+                    <span class="entry-no" aria-hidden="true">06</span>
+                    <div>
+                      <h3><a class="entry-title" href="./capstone-project-real-world-problems.html">Capstone Project คืออะไร แล้วทำไมเราถึงไปชวนหน่วยงานต่าง ๆ มาให้โจทย์กับนิสิต</a></h3>
+                      <p>เปิด 12 ตัวอย่างโจทย์ที่หน่วยงานเสนอให้นิสิต ฝึกตั้งแต่คุยกับคนรอใช้ผลงานจนถึงทดสอบต้นแบบภายใต้ข้อจำกัดของเขา</p>
+                      <div class="entry-actions">
+                        <a href="./capstone-project-real-world-problems.html" aria-label="อ่านบทความที่ 6 บนเว็บ">อ่านบนเว็บ →</a>
+                        <a class="facebook" href="https://www.facebook.com/punpiti/posts/pfbid0JxfUCF8FzxzwT1m2zQBBdQijxEEQKJC82gWhoCVmyovXXAmjay8GVFbzSJoHxy8gl" target="_blank" rel="noopener noreferrer" aria-label="เปิดโพสต์ที่ 6 บน Facebook">Facebook ↗</a>
+                        <time datetime="2026-12-18">ประมาณ 18 ธ.ค. 2569</time>
+                      </div>
+                    </div>
+                  </li>
+                </ol>
+              </section>
+              <section class="series-topic" id="jobs">
+                <div class="series-count">ชุดหลักเดือนธันวาคม · ตอนที่ 07–09</div>
+                <h2>ว่างงานสูงแล้วทำไมค่าจ้างก็สูงด้วย</h2>
+                <p>คนที่ได้งานแล้วอาจได้ค่าจ้างสูง ในขณะที่เพื่อนที่เรียนจบมาด้วยกันยังหางานไม่ได้ครับ ผมจึงอยากให้ดูทั้งสองตัวเลข ข้อมูลที่ผมยกมาเป็นข้อมูลของสหรัฐฯ และตัวเลขสองตัวนี้ก็ยังบอกไม่ได้ว่า AI มีส่วนแค่ไหน</p>
+                <p>สมมติว่า AI ช่วยให้คนห้าคนทำงานที่เคยใช้สิบคนได้ คนอีกห้าคนจะทำอะไรต่อ นี่เป็นโจทย์ของคนจัดหลักสูตรด้วยครับ เราใช้ AI ให้เด็กทำงานเดิมได้เร็วขึ้นแล้ว เราให้เขาลองทำงานอะไรที่เมื่อก่อนทำไม่ได้บ้าง</p>
+                <ol class="series-list" start="7">
+                  <li id="post-7">
+                    <span class="entry-no" aria-hidden="true">07</span>
+                    <div>
+                      <h3><a class="entry-title" href="./computer-engineering-unemployment-and-median-wages.html">วิศวะคอมพ์ว่างงานสูงเป็นอันดับสอง แต่ค่าจ้างสูงเป็นอันดับหนึ่ง</a></h3>
+                      <p>อ่านอันดับจากข้อมูลสหรัฐฯ ปี 2024 โดยแยกคนที่ใช้คำนวณอัตราว่างงานออกจากกลุ่มที่ใช้หาค่าจ้างมัธยฐาน แล้วดูด้วยว่าคนที่ได้งานทำงานระดับไหน</p>
+                      <div class="entry-actions">
+                        <a href="./computer-engineering-unemployment-and-median-wages.html" aria-label="อ่านบทความที่ 7 บนเว็บ">อ่านบนเว็บ →</a>
+                        <a class="facebook" href="https://www.facebook.com/punpiti/posts/pfbid02mYbm7FgxNqGgH7yEE3HEXKBTh8qjgQAnP44Shmc5mj2u9S8AumNDZWpP2RXT4PXXl" target="_blank" rel="noopener noreferrer" aria-label="เปิดโพสต์ที่ 7 บน Facebook">Facebook ↗</a>
+                        <time datetime="2026-12-19">ประมาณ 19 ธ.ค. 2569</time>
+                      </div>
+                    </div>
+                  </li>
+                  <li id="post-8">
+                    <span class="entry-no" aria-hidden="true">08</span>
+                    <div>
+                      <h3><a class="entry-title" href="./ai-career-choice-productivity-and-capability.html">ถ้าไม่เรียนวิศวะคอมพ์ เพราะกลัว AI แล้วสาขาอื่นจะปลอดภัยกว่าเหรอครับ</a></h3>
+                      <p>ก่อนตัดสินใจเปลี่ยนสาขา ลองดูว่าหลักสูตรที่สนใจจะช่วยให้เราทำอะไรเพิ่มขึ้นได้บ้าง เมื่อ AI ก็เข้าไปเปลี่ยนงานในสาขานั้นเหมือนกัน</p>
+                      <div class="entry-actions">
+                        <a href="./ai-career-choice-productivity-and-capability.html" aria-label="อ่านบทความที่ 8 บนเว็บ">อ่านบนเว็บ →</a>
+                        <a class="facebook" href="https://www.facebook.com/punpiti/posts/pfbid02Rdp5LF83oDZwvi2PRcBwGF58QvchQZ4oRY1jV5CqQ3N4brtgz2hjU6LR6BVCuPaUl" target="_blank" rel="noopener noreferrer" aria-label="เปิดโพสต์ที่ 8 บน Facebook">Facebook ↗</a>
+                        <time datetime="2026-12-21">ประมาณ 21 ธ.ค. 2569</time>
+                      </div>
+                    </div>
+                  </li>
+                  <li id="post-9">
+                    <span class="entry-no" aria-hidden="true">09</span>
+                    <div>
+                      <h3><a class="entry-title" href="./will-ai-replace-computer-engineers.html">แล้ว AI จะมาแย่งงานวิศวกรคอมพิวเตอร์จริงไหม</a></h3>
+                      <p>ถ้านิสิตที่มี AI ช่วยรับงานบางส่วนของทีมพัฒนาได้ งานระดับเดิมอาจใช้คนน้อยลง ลองดูจากโจทย์จัดรถว่าตรงไหนยังต้องอาศัยฝีมือวิศวกร</p>
+                      <div class="entry-actions">
+                        <a href="./will-ai-replace-computer-engineers.html" aria-label="อ่านบทความที่ 9 บนเว็บ">อ่านบนเว็บ →</a>
+                        <a class="facebook" href="https://www.facebook.com/punpiti/posts/pfbid037kkofc1w8G6wHDFigMBz64DJC654cujqYYDN3DM9Y8CVXAB9K4s1pd6NThdGtNopl" target="_blank" rel="noopener noreferrer" aria-label="เปิดโพสต์ที่ 9 บน Facebook">Facebook ↗</a>
+                        <time datetime="2026-12-23">23 ธ.ค. 2569</time>
+                      </div>
+                    </div>
+                  </li>
+                </ol>
+              </section>
+              <section class="series-topic" id="future">
+                <div class="series-count">ชุดหลักเดือนธันวาคม · ตอนที่ 10</div>
+                <h2>มหาวิทยาลัยจะเตรียมเด็กไปทำงานอะไร</h2>
+                <p>ลองกลับไปดูโครงงานของเด็กสองสามคนตอนต้นเรื่องครับ สมมติว่าเขาได้โจทย์จัดรถหัวลากให้วิ่งเที่ยวเปล่าน้อยลง ผมอยากให้เขาไปคุยกับคนจัดรถ เอาแผนที่โปรแกรมเสนอมาเทียบกับแผนเดิม แล้วอธิบายให้เจ้าของรถฟังได้ว่า รถจะวิ่งเปล่าน้อยลงกี่กิโลเมตรและต้นทุนจะลดลงด้วยหรือเปล่า</p>
+                <p>เด็กยังต้องเรียนเขียนโปรแกรมครับ แต่ถ้าอยากให้เขาเรียนไปจนถึงวันที่ตอบคำถามของคนจัดรถได้ด้วย เราก็ต้องกล้าตัดเรื่องที่เลิกใช้กันแล้วออกจากหลักสูตร เอาเวลาคืนให้เด็กไปลองแก้ปัญหากับคนที่รอใช้ผลงาน ผมว่านี่เป็นทางที่วิศวกรรมคอมพิวเตอร์จะขยายขอบเขตของวิชาชีพออกไปได้อีกมาก</p>
+                <blockquote cite="https://www.facebook.com/punpiti/posts/pfbid02SDfsUxCzK17Wwj5Q2TmBwkF4H8ZPKmCnTTZAkWZZJGsnfkSt4ZxMxpiQCFAheCdhl">ผมไม่ได้กังวลว่าวิศวกรรมคอมพิวเตอร์จะไม่มีงานให้ทำ<br>แต่ผมกังวลว่ามหาวิทยาลัยจะยังผลิตวิศวกรคอมพิวเตอร์สำหรับงานที่โลกกำลังเลิกทำ</blockquote>
+                <ol class="series-list" start="10">
+                  <li id="post-10">
+                    <span class="entry-no" aria-hidden="true">10</span>
+                    <div>
+                      <h3><a class="entry-title" href="./computer-engineering-expanding-professional-scope.html">วิศวกรรมคอมพิวเตอร์กำลังจะหมดความสำคัญ หรือกำลังขยายขอบเขตของวิชาชีพ?</a></h3>
+                      <p>สรุป 7 ข้อตั้งแต่สัญญาณจากตลาดแรงงาน เหตุผลที่ยังต้องเรียนเขียนโปรแกรม ไปจนถึงสิ่งที่มหาวิทยาลัยควรกล้าตัดออกจากหลักสูตร</p>
+                      <div class="entry-actions">
+                        <a href="./computer-engineering-expanding-professional-scope.html" aria-label="อ่านบทความที่ 10 บนเว็บ">อ่านบนเว็บ →</a>
+                        <a class="facebook" href="https://www.facebook.com/punpiti/posts/pfbid02SDfsUxCzK17Wwj5Q2TmBwkF4H8ZPKmCnTTZAkWZZJGsnfkSt4ZxMxpiQCFAheCdhl" target="_blank" rel="noopener noreferrer" aria-label="เปิดโพสต์ที่ 10 บน Facebook">Facebook ↗</a>
+                        <time datetime="2026-12-27">27 ธ.ค. 2569</time>
+                      </div>
+                    </div>
+                  </li>
+                </ol>
+              </section>
+              <section class="series-topic" id="earlier">
+                <div class="series-count">อ่านต่อ · 10 เรื่อง</div>
+                <h2>บทความที่ปูพื้นให้เรื่องชุดนี้</h2>
+                <p>ก่อนเขียนชุดเดือนธันวาคม ผมเคยลองตอบคำถามเดียวกันจากหลายมุม ตั้งแต่ตอนเป็นหัวหน้าภาควิชา ตอนพิจารณาหลักสูตร ไปจนถึงตอนที่ต้องตัดสินใจว่าจะเก็บอะไรไว้สอนในวิชาของตัวเอง</p>
+                <ol class="series-list" start="11">
+                  <li id="post-11">
+                    <span class="entry-no" aria-hidden="true">11</span>
+                    <div>
+                      <h3><a class="entry-title" href="./from-computer-science-to-computational-everything.html">จาก Computer Science สู่ Computational Everything เมื่อทุกสาขากำลังถูกคอมพิวเตอร์เขียนใหม่</a></h3>
+                      <p>ความรู้คอมพิวเตอร์กระจายไปอยู่ในอาชีพอื่นมากขึ้น คนที่เก่งคอมพิวเตอร์จะพบตลาดงานใหม่ได้ที่ไหน</p>
+                      <div class="entry-actions">
+                        <a href="./from-computer-science-to-computational-everything.html" aria-label="อ่านบทความที่ 11 บนเว็บ">อ่านบนเว็บ →</a>
+                        <a class="facebook" href="https://www.facebook.com/punpiti/posts/pfbid02eMiWnGHw8tCZRzhykp8CRYjUu9VMJh271KH2JLxzyrQVwjLdmaNbb7xWrETzPZizl" target="_blank" rel="noopener noreferrer" aria-label="เปิดโพสต์ที่ 11 บน Facebook">Facebook ↗</a>
+                        <time datetime="2025-12-17">17 ธ.ค. 2568</time>
+                      </div>
+                    </div>
+                  </li>
+                  <li id="post-12">
+                    <span class="entry-no" aria-hidden="true">12</span>
+                    <div>
+                      <h3><a class="entry-title" href="./leading-cpe-through-covid-and-ai.html">องค์กรจะอยู่รอดในโลกที่เปลี่ยนเร็วได้ ต้องมีเป้าหมายชัดและกล้าเล่นเกมแบบ dynamic</a></h3>
+                      <p>บันทึกช่วงที่ผมเป็นหัวหน้าภาควิศวกรรมคอมพิวเตอร์ ผ่านทั้งโควิดและการมาถึงของ AI เราจะเลือกทุ่มเวลาให้กับงานไหน</p>
+                      <div class="entry-actions">
+                        <a href="./leading-cpe-through-covid-and-ai.html" aria-label="อ่านบทความที่ 12 บนเว็บ">อ่านบนเว็บ →</a>
+                        <a class="facebook" href="https://www.facebook.com/punpiti/posts/pfbid024WECmjZ1pWYEt4LKAZNqmrF4NJWhPMmWwK91QpH38hmbozQASFwbFwD2HyrmCEybl" target="_blank" rel="noopener noreferrer" aria-label="เปิดโพสต์ที่ 12 บน Facebook">Facebook ↗</a>
+                        <time datetime="2026-03-12">12 มี.ค. 2569</time>
+                      </div>
+                    </div>
+                  </li>
+                  <li id="post-13">
+                    <span class="entry-no" aria-hidden="true">13</span>
+                    <div>
+                      <h3><a class="entry-title" href="./curriculum-llm-ep3.html">ในยุค LLM หลักสูตรต้องสอนการออกแบบระบบ ไม่ใช่แค่ทักษะที่ AI ทำแทนได้</a></h3>
+                      <p>เมื่อโมเดลภาษาช่วยทำงานย่อยได้มากขึ้น หลักสูตรจะฝึกให้คนออกแบบระบบและตัดสินใจเองได้อย่างไร</p>
+                      <div class="entry-actions">
+                        <a href="./curriculum-llm-ep3.html" aria-label="อ่านบทความที่ 13 บนเว็บ">อ่านบนเว็บ →</a>
+                        <a class="facebook" href="https://www.facebook.com/punpiti/posts/pfbid07MTtRbNBsf3PH7x4SYdgEr65vsxwNW2Gkg7z3WDWpHTLkw7DWHiyPQ2HxKSpEVD5l" target="_blank" rel="noopener noreferrer" aria-label="เปิดโพสต์ที่ 13 บน Facebook">Facebook ↗</a>
+                        <time datetime="2026-04-18">18 เม.ย. 2569</time>
+                      </div>
+                    </div>
+                  </li>
+                  <li id="post-14">
+                    <span class="entry-no" aria-hidden="true">14</span>
+                    <div>
+                      <h3><a class="entry-title" href="./curriculum-ep2-who-are-we-designing-for.html">หลักสูตรที่ดีต้องตอบทั้งผู้เรียนและสังคม ไม่ใช่แค่วิชาที่ผู้สอนอยากสอน</a></h3>
+                      <p>ใช้วิศวกรรมคอมพิวเตอร์เป็นตัวอย่างของสาขายอดนิยมที่ต้องทบทวนว่าสิ่งที่สอนยังตรงกับงานที่บัณฑิตจะไปทำเพียงใด</p>
+                      <div class="entry-actions">
+                        <a href="./curriculum-ep2-who-are-we-designing-for.html" aria-label="อ่านบทความที่ 14 บนเว็บ">อ่านบนเว็บ →</a>
+                        <a class="facebook" href="https://www.facebook.com/punpiti/posts/pfbid0cU53v1SNV1d9sRA7dsdaxeaf9rSh8aQ8QpCDEVs1sYjdWeBPc9egf36o5y36zZWZl" target="_blank" rel="noopener noreferrer" aria-label="เปิดโพสต์ที่ 14 บน Facebook">Facebook ↗</a>
+                        <time datetime="2026-04-17">17 เม.ย. 2569</time>
+                      </div>
+                    </div>
+                  </li>
+                  <li id="post-15">
+                    <span class="entry-no" aria-hidden="true">15</span>
+                    <div>
+                      <h3><a class="entry-title" href="./computer-engineering-graduate-with-a-core.html">บัณฑิตวิศวกรรมคอมพิวเตอร์ที่ผมอยากเห็น: วิศวกรที่มีแกนและเรียนรู้ต่อได้</a></h3>
+                      <p>เมื่อเจอโจทย์ที่ไม่เคยเรียน ผมอยากเห็นบัณฑิตรู้ว่าจะเริ่มหาความรู้ตรงไหน ทำงานกับใคร และหาหลักฐานอะไรมาตรวจผลงาน</p>
+                      <div class="entry-actions">
+                        <a href="./computer-engineering-graduate-with-a-core.html" aria-label="อ่านบทความที่ 15 บนเว็บ">อ่านบนเว็บ →</a>
+                        <a class="facebook" href="https://www.facebook.com/punpiti/posts/pfbid0q9uY4v5SDre8tofZqUsdDfNGAQ7HHZz2tJyWSzQ5yzPMeoPxrXqECDoMVfn12rTCl" target="_blank" rel="noopener noreferrer" aria-label="เปิดโพสต์ที่ 15 บน Facebook">Facebook ↗</a>
+                        <time datetime="2026-08-22">22 ส.ค. 2569</time>
+                      </div>
+                    </div>
+                  </li>
+                  <li id="post-16">
+                    <span class="entry-no" aria-hidden="true">16</span>
+                    <div>
+                      <h3><a class="entry-title" href="./ai-as-common-tool-across-engineering.html">เมื่อ AI กลายเป็นทักษะร่วม วิศวกรยังต้องลึกในศาสตร์ของตัวเอง</a></h3>
+                      <p>ชวนดูหัวข้อโครงงานวิศวกรรมคอมพิวเตอร์ 23 โครงงาน ว่านิสิตนำ AI ไปใช้กับเกม ระบบ และงานเฉพาะทางต่างกันอย่างไร</p>
+                      <div class="entry-actions">
+                        <a href="./ai-as-common-tool-across-engineering.html" aria-label="อ่านบทความที่ 16 บนเว็บ">อ่านบนเว็บ →</a>
+                        <a class="facebook" href="https://www.facebook.com/punpiti/posts/pfbid0376oj1KfgzhvtLQD1TWs7Lmtvj3SrPWqfEEW8AH3d5j957H6GJTibjPAa5jtMeVHkl" target="_blank" rel="noopener noreferrer" aria-label="เปิดโพสต์ที่ 16 บน Facebook">Facebook ↗</a>
+                        <time datetime="2026-09-03">3 ก.ย. 2569</time>
+                      </div>
+                    </div>
+                  </li>
+                  <li id="post-17">
+                    <span class="entry-no" aria-hidden="true">17</span>
+                    <div>
+                      <h3><a class="entry-title" href="./computer-engineering-and-the-carbon-credit-game.html">วิศวกรคอมพิวเตอร์ยุคใหม่ต้องเข้าใจกติกาโลกอย่าง carbon credit ไม่ใช่แค่เขียนโค้ดเก่ง</a></h3>
+                      <p>กว่าจะสร้างระบบข้อมูลคาร์บอนที่คนเชื่อถือได้ วิศวกรต้องเข้าใจว่าผู้ใช้วัด รายงาน และทวนสอบข้อมูลกันอย่างไร</p>
+                      <div class="entry-actions">
+                        <a href="./computer-engineering-and-the-carbon-credit-game.html" aria-label="อ่านบทความที่ 17 บนเว็บ">อ่านบนเว็บ →</a>
+                        <a class="facebook" href="https://www.facebook.com/punpiti/posts/pfbid0L2Lbt7LZ2rwiZMZfANKMsWpfeweFRaVrj8FULSVdXhonyBtbA211Q2CpcXXuuc3rl" target="_blank" rel="noopener noreferrer" aria-label="เปิดโพสต์ที่ 17 บน Facebook">Facebook ↗</a>
+                        <time datetime="2026-03-30">30 มี.ค. 2569</time>
+                      </div>
+                    </div>
+                  </li>
+                  <li id="post-18">
+                    <span class="entry-no" aria-hidden="true">18</span>
+                    <div>
+                      <h3><a class="entry-title" href="./from-edge-detection-to-latent-space.html">เมื่อ Deep Learning เปลี่ยน computer vision คำถามสำคัญจึงไม่ใช่ว่าจะสอนทุกอย่างเหมือนเดิมหรือไม่ แต่คืออะไรควรเก็บไว้เป็นแก่น</a></h3>
+                      <p>เมื่อวิธีวิเคราะห์ภาพเปลี่ยนไป ผมต้องเลือกว่าจะสอนเทคนิคเดิมให้ลึกแค่ไหน และความเข้าใจส่วนไหนที่นิสิตยังต้องใช้</p>
+                      <div class="entry-actions">
+                        <a href="./from-edge-detection-to-latent-space.html" aria-label="อ่านบทความที่ 18 บนเว็บ">อ่านบนเว็บ →</a>
+                        <a class="facebook" href="https://www.facebook.com/punpiti/posts/pfbid0eb9hmefUbfHve3tenNqqUFFVPkgyMfstSftJmPw8PncSoyrGGThZWGusbpFuJk1cl" target="_blank" rel="noopener noreferrer" aria-label="เปิดโพสต์ที่ 18 บน Facebook">Facebook ↗</a>
+                        <time datetime="2025-07-25">25 ก.ค. 2568</time>
+                      </div>
+                    </div>
+                  </li>
+                  <li id="post-19">
+                    <span class="entry-no" aria-hidden="true">19</span>
+                    <div>
+                      <h3><a class="entry-title" href="./homework-locker-and-digital-transformation.html">ตู้ล็อกเกอร์ส่งการบ้านกำลังหายไป แต่คำถามใหม่คือเราจะวัดความสามารถมนุษย์อย่างไรในยุค AI</a></h3>
+                      <p>จากตู้ส่งการบ้านหน้าภาควิชาถึงงานที่ AI ช่วยทำได้ อาจารย์จะรู้ได้อย่างไรว่านิสิตทำอะไรเป็นด้วยตัวเอง</p>
+                      <div class="entry-actions">
+                        <a href="./homework-locker-and-digital-transformation.html" aria-label="อ่านบทความที่ 19 บนเว็บ">อ่านบนเว็บ →</a>
+                        <a class="facebook" href="https://www.facebook.com/punpiti/posts/pfbid0319cbi85NCHCJNLmgcQMioDZSZJhV1FDVTi7DgBThWpxdYgGtC6sZHpEmxwEyS974l" target="_blank" rel="noopener noreferrer" aria-label="เปิดโพสต์ที่ 19 บน Facebook">Facebook ↗</a>
+                        <time datetime="2026-03-17">17 มี.ค. 2569</time>
+                      </div>
+                    </div>
+                  </li>
+                  <li id="post-20">
+                    <span class="entry-no" aria-hidden="true">20</span>
+                    <div>
+                      <h3><a class="entry-title" href="./classrooms-will-change-how-will-learning-change.html">ห้องเรียนกำลังจะเปลี่ยน แล้ววิธีเรียนของเราล่ะ</a></h3>
+                      <p>เมื่อหาเนื้อหาวิชาได้เอง เวลาในห้องเรียนควรเหลือไว้ให้นิสิตลองแก้โจทย์ ฝึกวิธีคิด และแสดงให้เห็นว่าเรียนรู้ได้เองแค่ไหน</p>
+                      <div class="entry-actions">
+                        <a href="./classrooms-will-change-how-will-learning-change.html" aria-label="อ่านบทความที่ 20 บนเว็บ">อ่านบนเว็บ →</a>
+                        <a class="facebook" href="https://www.facebook.com/punpiti/posts/pfbid034ckw61AxUYBkzW4TBunjVmemSqxD4hpE8rojUmvmN6pjbbZPhWWneDSyswmHPTzHl" target="_blank" rel="noopener noreferrer" aria-label="เปิดโพสต์ที่ 20 บน Facebook">Facebook ↗</a>
+                        <time datetime="2026-08-09">9 ส.ค. 2569</time>
+                      </div>
+                    </div>
+                  </li>
+                </ol>
+              </section>
+              <a class="return" href="#top">กลับขึ้นด้านบน ↑</a>
+            </div>
+          </div>
+        </article>
+        <footer class="footer" data-me-article-footer></footer>
+      </div>
+    </div>
+  </main>
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <div class="lightbox-dialog" role="dialog" aria-modal="true" aria-label="ภาพขยายใหญ่">
+      <button class="lightbox-close" id="lightboxClose" type="button" aria-label="ปิดภาพขยาย">×</button>
+      <img class="lightbox-image" id="lightboxImage" src="" alt="">
+    </div>
+  </div>
+  <script src="../assets/me-article-shell.js" defer></script>
+  <script src="../assets/archive-lightbox.js" defer></script>
+  <script>
+    const copyLink = document.getElementById("copy-link");
+    if (navigator.clipboard?.writeText) {
+      copyLink.hidden = false;
+      copyLink.addEventListener("click", async () => {
+        const url = document.querySelector('link[rel="canonical"]').href;
+        try {
+          await navigator.clipboard.writeText(url);
+          copyLink.textContent = "คัดลอกลิงก์แล้ว";
+          setTimeout(() => { copyLink.textContent = "คัดลอกลิงก์หน้านี้"; }, 2400);
+        } catch {
+          window.prompt("คัดลอกลิงก์รวมบทความ", url);
+        }
+      });
+    }
+  </script>
+</body>
+</html>

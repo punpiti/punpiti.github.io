@@ -1,5 +1,65 @@
 window.ARTICLES_DATA = [
   {
+    "slug": "computer-engineering",
+    "path": "./computer-engineering.html",
+    "archive_path": "articles/computer-engineering.html",
+    "title": "วิศวะคอมพ์จะอยู่รอดอย่างไร เมื่อ AI เขียนโปรแกรมได้",
+    "summary": "อนาคตของวิศวกรรมคอมพิวเตอร์จากคำถามของคนเลือกเรียน คนหางาน และคนสอน รวม 10 ตอนหลักกับบทความปูพื้นอีก 10 เรื่อง พร้อมลิงก์ Facebook ทุกตอน",
+    "category": "AI วิศวกรรมคอมพิวเตอร์ และการศึกษา",
+    "date": "2026-12-27",
+    "display_date": "27 December 2026",
+    "image_index": "assets/why-study-computer-engineering-in-the-ai-era.jpg",
+    "image_alt": "ภาพผู้เขียนยืนข้างป้ายภาควิชาวิศวกรรมคอมพิวเตอร์ คณะวิศวกรรมศาสตร์ มหาวิทยาลัยเกษตรศาสตร์",
+    "tags": [
+      "computer-engineering",
+      "ai",
+      "future-of-work",
+      "curriculum-development",
+      "higher-education",
+      "aiep"
+    ]
+  },
+  {
+    "slug": "computer-engineering-expanding-professional-scope",
+    "path": "./computer-engineering-expanding-professional-scope.html",
+    "archive_path": "articles/computer-engineering-expanding-professional-scope.html",
+    "title": "วิศวกรรมคอมพิวเตอร์กำลังจะหมดความสำคัญ หรือกำลังขยายขอบเขตของวิชาชีพ?",
+    "summary": "7 ข้อจากเรื่องที่ผมเขียนมาตลอดเดือน ทั้งอัตราว่างงาน ค่าจ้าง การเขียนโปรแกรม และบทบาทของมหาวิทยาลัย เมื่อ AI เปิดโอกาสให้วิศวกรทำงานข้ามสาขาได้มากขึ้น",
+    "category": "AI วิศวกรรมคอมพิวเตอร์ และการศึกษา",
+    "date": "2026-12-27",
+    "display_date": "27 December 2026 เวลา 09:30 น.",
+    "image_index": "assets/computer-engineering-expanding-professional-scope.jpg",
+    "image_alt": "พันธุ์ปิติ เปี่ยมสง่า สวมเสื้อโปโลสีน้ำเงินปักอักษร KU ยืนหน้าป้าย Department of Computer Engineering มหาวิทยาลัยเกษตรศาสตร์",
+    "tags": [
+      "computer-engineering",
+      "ai",
+      "future-of-work",
+      "curriculum-development",
+      "higher-education",
+      "aiep"
+    ]
+  },
+  {
+    "slug": "will-ai-replace-computer-engineers",
+    "path": "./will-ai-replace-computer-engineers.html",
+    "archive_path": "articles/will-ai-replace-computer-engineers.html",
+    "title": "แล้ว AI จะมาแย่งงานวิศวกรคอมพิวเตอร์จริงไหม",
+    "summary": "จากโจทย์จัดรถหัวลากให้วิ่งเที่ยวเปล่าน้อยลงถึงหุ่นยนต์เตรียมวัตถุดิบ ชวนดู 12 ตัวอย่างจาก Capstone Project ปีการศึกษา 2570 ว่า AI เปลี่ยนงานวิศวกรและสิ่งที่นิสิตต้องเรียนรู้อย่างไร",
+    "category": "AI วิศวกรรมคอมพิวเตอร์ และการศึกษา",
+    "date": "2026-12-23",
+    "display_date": "23 December 2026 เวลา 07:52 น.",
+    "image_index": "assets/will-ai-replace-computer-engineers.jpg",
+    "image_alt": "Computer Engineering Beyond Coding ภาพตัวอย่างงานโลจิสติกส์ สิ่งแวดล้อม การผลิตอาหาร ท้องถิ่น สื่อ การศึกษา การบริหาร และการเงิน รอบแกนวิศวกรรมคอมพิวเตอร์",
+    "tags": [
+      "ai",
+      "computer-engineering",
+      "capstone-project",
+      "future-of-work",
+      "higher-education",
+      "aiep"
+    ]
+  },
+  {
     "slug": "ai-career-choice-productivity-and-capability",
     "path": "./ai-career-choice-productivity-and-capability.html",
     "archive_path": "articles/ai-career-choice-productivity-and-capability.html",

@@ -230,3 +230,6 @@ https://madlab.cpe.ku.ac.th/punpiti/articles/ai-ai-engineering-computer-engineer
 https://madlab.cpe.ku.ac.th/punpiti/articles/capstone-project-real-world-problems.html
 https://madlab.cpe.ku.ac.th/punpiti/articles/computer-engineering-unemployment-and-median-wages.html
 https://madlab.cpe.ku.ac.th/punpiti/articles/ai-career-choice-productivity-and-capability.html
+https://madlab.cpe.ku.ac.th/punpiti/articles/will-ai-replace-computer-engineers.html
+https://madlab.cpe.ku.ac.th/punpiti/articles/computer-engineering-expanding-professional-scope.html
+https://madlab.cpe.ku.ac.th/punpiti/articles/computer-engineering.html
