@@ -1,5 +1,25 @@
 window.ARTICLES_DATA = [
   {
+    "slug": "why-i-still-recommend-computer-engineering",
+    "path": "./why-i-still-recommend-computer-engineering.html",
+    "archive_path": "articles/why-i-still-recommend-computer-engineering.html",
+    "title": "AI มาแบบนี้แล้ว วิศวะคอมพ์ยังน่าเรียนอยู่ไหม",
+    "summary": "ขอบคุณภาควิชาวิศวกรรมคอมพิวเตอร์ มก. ที่รวบรวมเรื่องชุดปลายปีเป็น 5 ส่วน ผมยังเชียร์ให้เรียน เพราะ AI ช่วยเขียนโค้ด เราจึงลงลึกกับแนวคิดและโจทย์ของคนหน้างานได้มากขึ้น",
+    "category": "AI วิศวกรรมคอมพิวเตอร์ และการศึกษา",
+    "date": "2026-12-29",
+    "display_date": "29 December 2026 เวลา 18:23 น.",
+    "image_index": "assets/why-study-computer-engineering-in-the-ai-era.jpg",
+    "image_alt": "ภาพผู้เขียนยืนข้างป้ายภาควิชาวิศวกรรมคอมพิวเตอร์ คณะวิศวกรรมศาสตร์ มหาวิทยาลัยเกษตรศาสตร์",
+    "tags": [
+      "computer-engineering",
+      "ai",
+      "future-of-work",
+      "higher-education",
+      "curriculum-development",
+      "aiep"
+    ]
+  },
+  {
     "slug": "computer-engineering",
     "path": "./computer-engineering.html",
     "archive_path": "articles/computer-engineering.html",

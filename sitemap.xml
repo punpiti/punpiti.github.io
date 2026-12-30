@@ -2,23 +2,23 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://madlab.cpe.ku.ac.th/punpiti/</loc>
-    <lastmod>2026-10-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://madlab.cpe.ku.ac.th/punpiti/index-en.html</loc>
-    <lastmod>2026-10-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://madlab.cpe.ku.ac.th/punpiti/profile.html</loc>
-    <lastmod>2026-10-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://madlab.cpe.ku.ac.th/punpiti/publications.html</loc>
-    <lastmod>2026-10-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://madlab.cpe.ku.ac.th/punpiti/classes.html</loc>
-    <lastmod>2026-10-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://madlab.cpe.ku.ac.th/punpiti/articles.html</loc>
@@ -26,19 +26,19 @@
   </url>
   <url>
     <loc>https://madlab.cpe.ku.ac.th/punpiti/apps.html</loc>
-    <lastmod>2026-10-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://madlab.cpe.ku.ac.th/punpiti/teaching.html</loc>
-    <lastmod>2026-10-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://madlab.cpe.ku.ac.th/punpiti/research.html</loc>
-    <lastmod>2026-10-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://madlab.cpe.ku.ac.th/punpiti/university-systems.html</loc>
-    <lastmod>2026-10-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://madlab.cpe.ku.ac.th/punpiti/articles/a-good-day-after-a-lost-wallet-and-a-long-duty.html</loc>
@@ -866,11 +866,11 @@
   </url>
   <url>
     <loc>https://madlab.cpe.ku.ac.th/punpiti/articles/shrinking-student-cohorts-admission-monitoring.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://madlab.cpe.ku.ac.th/punpiti/articles/academic-career-workload-resources-and-evaluation.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://madlab.cpe.ku.ac.th/punpiti/articles/public-private-research-investment-national-capability.html</loc>
@@ -886,27 +886,27 @@
   </url>
   <url>
     <loc>https://madlab.cpe.ku.ac.th/punpiti/articles/aiep-fisheries-native-ai-engineering.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://madlab.cpe.ku.ac.th/punpiti/articles/future-of-computer-engineering-domain-native-ai.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://madlab.cpe.ku.ac.th/punpiti/articles/why-study-computer-engineering-in-the-ai-era.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://madlab.cpe.ku.ac.th/punpiti/articles/ku-dean-selection-staff-feedback.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://madlab.cpe.ku.ac.th/punpiti/articles/pla-ngian-sashimi-tasting-note.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://madlab.cpe.ku.ac.th/punpiti/articles/computer-engineering-deep-and-broad-in-the-ai-era.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://madlab.cpe.ku.ac.th/punpiti/articles/ai-engineer-at-ku-domain-native-aiep.html</loc>
@@ -939,5 +939,9 @@
   <url>
     <loc>https://madlab.cpe.ku.ac.th/punpiti/articles/computer-engineering.html</loc>
     <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://madlab.cpe.ku.ac.th/punpiti/articles/why-i-still-recommend-computer-engineering.html</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
 </urlset>
